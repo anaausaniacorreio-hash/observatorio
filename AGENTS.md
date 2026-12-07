@@ -28,3 +28,5 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+- Serve the atlas from the latest single public snapshot in Lovable Cloud, with the bundled JSON as a read-only fallback; weekly refreshes must be authenticated and replace the snapshot only after all 195 countries are present so a source outage never erases the last good data.
