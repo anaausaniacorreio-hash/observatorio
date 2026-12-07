@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:description", content: "Mapa interativo de líderes, partidos políticos e eleições nacionais." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "theme-color", content: "#f3f0e7" },
+      { name: "theme-color", content: "#121d19" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
