@@ -1,4 +1,4 @@
-import { lazy, Suspense, useMemo, useState } from "react";
+import { lazy, Suspense, useEffect, useMemo, useState } from "react";
 import { ClientOnly, createFileRoute } from "@tanstack/react-router";
 import {
   ArrowDown,
@@ -10,6 +10,8 @@ import {
   Globe2,
   LayoutGrid,
   Map as MapIcon,
+  PanelLeftClose,
+  PanelLeftOpen,
   RotateCcw,
   Search,
   ShieldCheck,
@@ -63,6 +65,15 @@ function Index() {
   const [electionOnly, setElectionOnly] = useState(false);
   const [selectedIso, setSelectedIso] = useState<string | null>(null);
   const [resetKey, setResetKey] = useState(0);
+  // Menu lateral começa escondido para o mapa ocupar a largura; a escolha fica salva no navegador.
+  const [navOpen, setNavOpen] = useState(false);
+  useEffect(() => {
+    if (window.localStorage.getItem("observatorio-nav") === "open") setNavOpen(true);
+  }, []);
+  function toggleNav(open: boolean) {
+    setNavOpen(open);
+    window.localStorage.setItem("observatorio-nav", open ? "open" : "closed");
+  }
 
   const regions = useMemo(
     () =>
@@ -135,8 +146,26 @@ function Index() {
   }
 
   return (
-    <div className="app-shell">
-      <aside className="side-nav" aria-label="Menu lateral">
+    <div className={`app-shell ${navOpen ? "app-shell--nav-open" : "app-shell--nav-closed"}`}>
+      <button
+        type="button"
+        className="nav-toggle"
+        onClick={() => toggleNav(true)}
+        aria-label="Abrir menu lateral"
+        aria-expanded={navOpen}
+        hidden={navOpen}
+      >
+        <PanelLeftOpen aria-hidden="true" />
+      </button>
+      <aside className="side-nav" aria-label="Menu lateral" inert={!navOpen}>
+        <button
+          type="button"
+          className="side-nav__close"
+          onClick={() => toggleNav(false)}
+          aria-label="Esconder menu lateral"
+        >
+          <PanelLeftClose aria-hidden="true" />
+        </button>
         <a href="#top" className="side-nav__brand" aria-label="Observatório — início">
           <span className="side-nav__logo">
             <Globe2 aria-hidden="true" />

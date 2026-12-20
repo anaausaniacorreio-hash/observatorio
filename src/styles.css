@@ -746,3 +746,26 @@ p.country-panel__country-source { margin-bottom: 0; }
 .source-list__status--ok { display: flex; gap: 6px; align-items: flex-start; color: var(--primary); }
 .source-list__status--ok svg { width: 14px; height: 14px; flex: none; margin-top: 1px; }
 @media (max-width: 1279px) { .source-list { grid-column: 1 / -1; } }
+
+/* Menu lateral recolhível: escondido, a lista de países encosta na esquerda e o mapa ganha a largura. */
+.side-nav { transition: transform 220ms ease; }
+.side-nav__close {
+  position: absolute; top: 22px; right: -15px; display: inline-flex; align-items: center; justify-content: center;
+  width: 30px; height: 30px; border: 1px solid var(--border); border-radius: var(--radius); background: var(--sidebar); color: var(--muted-foreground);
+}
+.side-nav__close:hover, .nav-toggle:hover { color: var(--primary); border-color: var(--primary); }
+.side-nav__close svg, .nav-toggle svg { width: 16px; height: 16px; }
+.nav-toggle {
+  position: fixed; top: 14px; left: 14px; z-index: 61; display: none; align-items: center; justify-content: center;
+  width: 36px; height: 36px; border: 1px solid var(--border); border-radius: var(--radius);
+  background: var(--sidebar); color: var(--foreground); box-shadow: var(--shadow-card);
+}
+.nav-toggle[hidden] { display: none !important; }
+@media (min-width: 1001px) {
+  .app-shell { transition: padding-left 220ms ease; }
+  .app-shell--nav-closed { padding-left: 0; }
+  .app-shell--nav-closed .side-nav { transform: translateX(-100%); }
+  .app-shell--nav-closed .nav-toggle { display: inline-flex; }
+  .app-shell--nav-closed .atlas-section { max-width: none; padding: 0 20px 0 64px; }
+  .app-shell--nav-closed .hero, .app-shell--nav-closed .content-wrap, .app-shell--nav-closed .site-footer { padding-left: 64px; }
+}
