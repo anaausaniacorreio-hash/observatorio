@@ -1,172 +1,357 @@
-import initialData from "@/data/atlas.json";
-import type { AtlasSnapshot, Country, Leader } from "./atlas-types";
+// Atualização semanal do atlas. Fontes, todas oficiais e sem Wikipédia ou Wikidata:
+//   - Líderes: diretório "World Leaders" da CIA (governo dos EUA, domínio público), uma página por país.
+//   - EUA (fora do diretório da CIA, que cobre só governos estrangeiros): página oficial da Casa Branca.
+//   - Eleições: lista pública de próximas eleições do IFES ElectionGuide (uso não comercial, com atribuição).
+//   - Fonte principal de conferência: o site oficial do governo de cada país (src/data/official-sites.json).
+//     A cada atualização o atlas abre esses sites e marca se o nome do líder atual aparece neles.
+//   - Países, nomes, regiões e sistema de governo: arquivo fixo src/data/countries.json
+//     (ISO 3166, Unicode CLDR e a última edição do CIA World Factbook).
+import countryList from "@/data/countries.json";
+import officialSiteList from "@/data/official-sites.json";
+import type { AtlasSnapshot, Country, Leader, OfficialSite } from "./atlas-types";
+import {
+  ciaPageDataUrl,
+  ciaPageUrl,
+  classifyLeaders,
+  foldName,
+  formatCiaName,
+  nextElectionsByCountry,
+  parseCiaPage,
+  parseElectionGuide,
+  parseKanteiCabinetPath,
+  parseKanteiPrimeMinister,
+  parseSanMarinoRegents,
+  parseVaticanPope,
+  pageMentionsLeader,
+  parseWhiteHousePresident,
+  slugify,
+  type CiaPage,
+} from "./atlas-parse";
 
-const bundled = initialData as AtlasSnapshot;
-const WIKIDATA_QUERY = `SELECT ?country ?iso3 ?hos ?hosLabel ?hosParty ?hosPartyLabel ?hosStart ?hosImage ?hog ?hogLabel ?hogParty ?hogPartyLabel ?hogStart ?hogImage WHERE {
-  ?country wdt:P298 ?iso3.
-  OPTIONAL {
-    ?country p:P35 ?hs. ?hs ps:P35 ?hos.
-    FILTER NOT EXISTS { ?hs pq:P582 ?end }
-    OPTIONAL { ?hs pq:P580 ?hosStart }
-    OPTIONAL { ?hos wdt:P102 ?hosParty }
-    OPTIONAL { ?hos wdt:P18 ?hosImage }
+interface CountryRecord {
+  iso3: string;
+  iso2: string;
+  numeric: string;
+  name: string;
+  region: string;
+  cia: string | null;
+  government: { label: string; original: string } | null;
+}
+
+const COUNTRIES = countryList as CountryRecord[];
+const USER_AGENT = "Observatorio/1.0 (+https://world-leaders-atlas.lovable.app)";
+const CIA_INDEX_URL = "https://www.cia.gov/resources/world-leaders/foreign-governments/";
+const WHITE_HOUSE_URL = "https://www.whitehouse.gov/administration/";
+const ELECTION_GUIDE_URL = "https://www.electionguide.org/elections/type/upcoming/";
+// Se mais páginas da CIA que isso falharem, a atualização é recusada e a última versão boa continua no ar.
+const MAX_CIA_FAILURES = 5;
+
+async function fetchText(url: string): Promise<string> {
+  const response = await fetch(url, {
+    headers: { "User-Agent": USER_AGENT, Accept: "application/json, text/html" },
+    signal: AbortSignal.timeout(20_000),
+  });
+  if (!response.ok) throw new Error(`${url} respondeu ${response.status}`);
+  return response.text();
+}
+
+async function mapLimit<T, R>(
+  items: T[],
+  limit: number,
+  task: (item: T) => Promise<R>,
+): Promise<R[]> {
+  const results: R[] = new Array<R>(items.length);
+  let next = 0;
+  async function worker() {
+    while (next < items.length) {
+      const index = next++;
+      results[index] = await task(items[index] as T);
+    }
   }
-  OPTIONAL {
-    ?country p:P6 ?hg. ?hg ps:P6 ?hog.
-    FILTER NOT EXISTS { ?hg pq:P582 ?end }
-    OPTIONAL { ?hg pq:P580 ?hogStart }
-    OPTIONAL { ?hog wdt:P102 ?hogParty }
-    OPTIONAL { ?hog wdt:P18 ?hogImage }
+  await Promise.all(Array.from({ length: Math.min(limit, items.length) }, worker));
+  return results;
+}
+
+async function fetchCiaPages(): Promise<Map<string, CiaPage>> {
+  const targets = COUNTRIES.filter((country) => country.cia);
+  const failures: string[] = [];
+  const pages = await mapLimit(targets, 6, async (country) => {
+    try {
+      return parseCiaPage(JSON.parse(await fetchText(ciaPageDataUrl(country.cia ?? ""))));
+    } catch (error) {
+      failures.push(`${country.iso3}: ${error instanceof Error ? error.message : String(error)}`);
+      return null;
+    }
+  });
+  if (failures.length > MAX_CIA_FAILURES) {
+    throw new Error(
+      `Diretório da CIA indisponível (${failures.length} falhas): ${failures.slice(0, 3).join("; ")}`,
+    );
   }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "pt,en,es,fr,de,it,sr,hr,bs". }
-}`;
+  if (failures.length) console.warn("Páginas da CIA que falharam:", failures.join("; "));
+  const byIso = new Map<string, CiaPage>();
+  targets.forEach((country, index) => {
+    const page = pages[index];
+    if (page) byIso.set(country.iso3, page);
+  });
+  return byIso;
+}
 
-type Binding = Record<string, { value: string } | undefined>;
-type MutableLeader = Leader & { partySet: Set<string>; partyIdSet: Set<string> };
+async function fetchUsPresident(): Promise<Leader | null> {
+  try {
+    const name = parseWhiteHousePresident(await fetchText(WHITE_HOUSE_URL));
+    if (!name) return null;
+    return {
+      id: slugify(name),
+      name,
+      title: "President",
+      since: null,
+      image: null,
+      sourceUrl: WHITE_HOUSE_URL,
+      parties: [],
+      partyIds: [],
+      partyStatus: "unknown",
+    };
+  } catch (error) {
+    console.warn("Casa Branca indisponível:", error instanceof Error ? error.message : error);
+    return null;
+  }
+}
 
-type ElectionApiItem = {
-  id: string;
-  country: string;
-  subdivision: string | null;
-  date: string;
-  status: string;
-  kind: string;
-  last_verified_at: string | null;
-  date_status: string;
+// Fichas da CIA sabidamente atrasadas, conferidas no site oficial de cada governo.
+const VATICAN_URL = "https://www.vatican.va/content/vatican/en.html";
+const KANTEI_URL = "https://japan.kantei.go.jp/";
+const SAN_MARINO_URL =
+  "https://www.reggenzadellarepubblica.sm/pub1/ReggenzaSM/Capitani_Reggenti/Capitani_Reggenti_In_Carica.html";
+
+interface OfficialCorrection {
+  source: string;
   url: string;
-  races: Array<{ name?: string }>;
-};
-
-function value(row: Binding, key: string): string | null {
-  return row[key]?.value ?? null;
+  apply: (country: Country) => Country;
 }
 
-function entityId(uri: string | null): string {
-  return uri?.split("/").at(-1) ?? "";
-}
-
-function portrait(filename: string | null): string | null {
-  if (!filename) return null;
-  const decoded = decodeURIComponent(filename);
-  const clean = decoded.includes("Special:FilePath/") ? decoded.split("Special:FilePath/").at(-1)! : decoded;
-  return `https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(clean)}?width=400`;
-}
-
-function addLeader(store: Map<string, MutableLeader>, row: Binding, prefix: "hos" | "hog"): void {
-  const uri = value(row, prefix);
-  if (!uri) return;
-  const id = entityId(uri);
-  const existing = store.get(id);
-  const leader: MutableLeader = existing ?? {
-    id,
-    name: value(row, `${prefix}Label`) ?? "Nome não informado",
-    since: value(row, `${prefix}Start`)?.slice(0, 10) ?? null,
-    image: portrait(value(row, `${prefix}Image`)),
-    wikidata: uri,
+function officialLeader(
+  name: string,
+  title: string,
+  sourceUrl: string,
+  extra: Partial<Leader> = {},
+): Leader {
+  return {
+    id: slugify(name),
+    name,
+    title,
+    since: null,
+    image: null,
+    sourceUrl,
     parties: [],
     partyIds: [],
-    partySet: new Set<string>(),
-    partyIdSet: new Set<string>(),
+    partyStatus: "unknown",
+    ...extra,
   };
-  if (!leader.image) leader.image = portrait(value(row, `${prefix}Image`));
-  const party = value(row, `${prefix}PartyLabel`);
-  const partyId = entityId(value(row, `${prefix}Party`));
-  if (party) leader.partySet.add(party);
-  if (partyId) leader.partyIdSet.add(partyId);
-  leader.parties = [...leader.partySet];
-  leader.partyIds = [...leader.partyIdSet];
-  store.set(id, leader);
 }
 
-function currentLeaders(store: Map<string, MutableLeader>, iso3: string, role: "state" | "government"): Leader[] {
-  let leaders = [...store.values()];
-  const dates = leaders.flatMap((leader) => leader.since ? [leader.since] : []);
-  if (dates.length && !(role === "state" && iso3 === "AND")) {
-    const latest = dates.sort().at(-1);
-    leaders = leaders.filter((leader) => leader.since === latest);
-  }
-  return leaders.map(({ partySet: _partySet, partyIdSet: _partyIdSet, ...leader }) => leader);
+async function vaticanCorrection(): Promise<OfficialCorrection | null> {
+  const pope = parseVaticanPope(await fetchText(VATICAN_URL));
+  if (!pope) return null;
+  const leader = officialLeader(pope, "Supreme Pontiff", VATICAN_URL, { partyStatus: "monarch" });
+  return {
+    source: "Santa Sé — vatican.va",
+    url: VATICAN_URL,
+    apply: (country) => ({
+      ...country,
+      headsOfState: [leader],
+      headsOfGovernment: [leader],
+      sameLeader: true,
+      collective: false,
+    }),
+  };
 }
 
-async function fetchJson<T>(url: URL): Promise<T> {
-  const response = await fetch(url, {
-    headers: { Accept: "application/json", "User-Agent": "AtlasDoPoder/1.0" },
-    signal: AbortSignal.timeout(120_000),
-  });
-  if (!response.ok) {
-    const body = await response.text();
-    throw new Error(`Fonte de dados falhou [${response.status}] ${url.hostname}: ${body.slice(0, 500)}`);
+async function japanCorrection(): Promise<OfficialCorrection | null> {
+  const path = parseKanteiCabinetPath(await fetchText(KANTEI_URL));
+  if (!path) return null;
+  const url = new URL(path, KANTEI_URL).toString();
+  const name = parseKanteiPrimeMinister(await fetchText(url));
+  if (!name) return null;
+  const leader = officialLeader(formatCiaName(name), "Prime Min.", url);
+  return {
+    source: "Gabinete do Primeiro-Ministro do Japão — kantei.go.jp",
+    url,
+    apply: (country) => ({ ...country, headsOfGovernment: [leader], sameLeader: false }),
+  };
+}
+
+async function sanMarinoCorrection(): Promise<OfficialCorrection | null> {
+  const { names, since } = parseSanMarinoRegents(await fetchText(SAN_MARINO_URL));
+  if (names.length !== 2) return null;
+  const regents = names.map((name) =>
+    officialLeader(name, "Captain Regent (Co-Head of State)", SAN_MARINO_URL, { since }),
+  );
+  return {
+    source: "Regência da República de San Marino — reggenzadellarepubblica.sm",
+    url: SAN_MARINO_URL,
+    apply: (country) => ({
+      ...country,
+      headsOfState: regents,
+      headsOfGovernment: regents,
+      sameLeader: true,
+      collective: true,
+    }),
+  };
+}
+
+const OFFICIAL_CORRECTIONS: Record<string, () => Promise<OfficialCorrection | null>> = {
+  VAT: vaticanCorrection,
+  JPN: japanCorrection,
+  SMR: sanMarinoCorrection,
+};
+
+async function fetchOfficialCorrections(): Promise<Map<string, OfficialCorrection>> {
+  const entries = await Promise.all(
+    Object.entries(OFFICIAL_CORRECTIONS).map(async ([iso3, load]) => {
+      try {
+        const correction = await load();
+        if (!correction)
+          console.warn(`Site oficial de ${iso3}: formato não reconhecido, mantida a ficha da CIA`);
+        return [iso3, correction] as const;
+      } catch (error) {
+        console.warn(
+          `Site oficial de ${iso3} indisponível, mantida a ficha da CIA:`,
+          error instanceof Error ? error.message : error,
+        );
+        return [iso3, null] as const;
+      }
+    }),
+  );
+  return new Map(
+    entries.flatMap(([iso3, correction]) => (correction ? [[iso3, correction] as const] : [])),
+  );
+}
+
+const OFFICIAL_SITES = officialSiteList as Record<string, string[]>;
+
+// Abre os sites oficiais do país e marca se o nome de algum líder atual aparece neles.
+// Nunca derruba a atualização: site fora do ar ou bloqueado fica como "não conferido".
+async function checkOfficialSites(country: Country, checkedAt: string): Promise<OfficialSite[]> {
+  const names = [...country.headsOfState, ...country.headsOfGovernment].map(
+    (leader) => leader.name,
+  );
+  const urls = OFFICIAL_SITES[country.iso3] ?? [];
+  const sites: OfficialSite[] = [];
+  for (const url of urls) {
+    try {
+      const response = await fetch(url, {
+        headers: { "User-Agent": USER_AGENT, Accept: "text/html" },
+        signal: AbortSignal.timeout(12_000),
+      });
+      const html = response.ok ? await response.text() : "";
+      sites.push({
+        url,
+        confirmed: names.length > 0 && pageMentionsLeader(html, names),
+        checkedAt: response.ok ? checkedAt : null,
+      });
+    } catch {
+      sites.push({ url, confirmed: false, checkedAt: null });
+    }
   }
-  return await response.json() as T;
+  return sites;
 }
 
 export async function buildAtlasSnapshot(now = new Date()): Promise<AtlasSnapshot> {
   const sourceDate = now.toISOString().slice(0, 10);
-  const wikidataUrl = new URL("https://query.wikidata.org/sparql");
-  wikidataUrl.searchParams.set("query", WIKIDATA_QUERY);
-  wikidataUrl.searchParams.set("format", "json");
-  const electionUrl = new URL("https://electionindex.org/v1/elections");
-  electionUrl.searchParams.set("from", sourceDate);
-  electionUrl.searchParams.set("to", `${now.getUTCFullYear() + 9}-12-31`);
-  electionUrl.searchParams.set("level", "national");
 
-  // Two independent sources; either failure aborts before the last good snapshot is replaced.
-  const [wikidata, electionData] = await Promise.all([
-    fetchJson<{ results: { bindings: Binding[] } }>(wikidataUrl),
-    fetchJson<{ data: ElectionApiItem[]; meta: { meta?: { dataset_version?: string } } }>(electionUrl),
+  // O calendário eleitoral é obrigatório: sem ele a atualização falha e a versão anterior permanece.
+  const [ciaPages, usPresident, electionHtml, corrections] = await Promise.all([
+    fetchCiaPages(),
+    fetchUsPresident(),
+    fetchText(ELECTION_GUIDE_URL),
+    fetchOfficialCorrections(),
   ]);
+  const elections = nextElectionsByCountry(parseElectionGuide(electionHtml), sourceDate);
+  const electionsByFolded = new Map(
+    [...elections].map(([name, election]) => [foldName(name), election]),
+  );
+  const english = new Intl.DisplayNames(["en"], { type: "region" });
 
-  const state = new Map<string, Map<string, MutableLeader>>();
-  const government = new Map<string, Map<string, MutableLeader>>();
-  for (const row of wikidata.results.bindings) {
-    const iso3 = value(row, "iso3");
-    if (!iso3 || !bundled.countries.some((country) => country.iso3 === iso3)) continue;
-    if (!state.has(iso3)) state.set(iso3, new Map());
-    if (!government.has(iso3)) government.set(iso3, new Map());
-    addLeader(state.get(iso3)!, row, "hos");
-    addLeader(government.get(iso3)!, row, "hog");
-  }
+  const ukPage = ciaPages.get("GBR");
+  const realmMonarch = ukPage
+    ? (classifyLeaders("GBR", ukPage, ciaPageUrl(ukPage.country), null).headsOfState[0] ?? null)
+    : null;
 
-  const electionByCountry = new Map<string, Country["nextElection"]>();
-  const kindLabels: Record<string, string> = {
-    general: "Eleição geral", presidential: "Eleição presidencial", legislative: "Eleição legislativa",
-    parliamentary: "Eleição parlamentar", runoff: "Segundo turno", referendum: "Referendo",
-  };
-  const sortedElections = [...electionData.data].sort((a, b) => a.date.localeCompare(b.date));
-  for (const election of sortedElections) {
-    if (election.subdivision || election.status !== "scheduled" || electionByCountry.has(election.country)) continue;
-    electionByCountry.set(election.country, {
-      id: election.id,
-      date: election.date,
-      kind: kindLabels[election.kind] ?? "Eleição nacional",
-      kindOriginal: election.kind,
-      url: election.url,
-      verifiedAt: election.last_verified_at,
-      dateStatus: election.date_status,
-      races: election.races.flatMap((race) => race.name ? [race.name] : []).slice(0, 3),
-    });
-  }
+  const countries: Country[] = COUNTRIES.map((record) => {
+    const page = ciaPages.get(record.iso3);
+    let leaders = {
+      headsOfState: [] as Leader[],
+      headsOfGovernment: [] as Leader[],
+      sameLeader: false,
+      collective: false,
+    };
+    let sourceUrl: string | null = null;
+    if (page && record.cia) {
+      sourceUrl = ciaPageUrl(record.cia);
+      leaders = classifyLeaders(record.iso3, page, sourceUrl, realmMonarch);
+    } else if (record.iso3 === "USA" && usPresident) {
+      sourceUrl = WHITE_HOUSE_URL;
+      leaders = {
+        headsOfState: [usPresident],
+        headsOfGovernment: [usPresident],
+        sameLeader: true,
+        collective: false,
+      };
+    }
 
-  const countries = bundled.countries.map((country) => {
-    const headsOfState = currentLeaders(state.get(country.iso3) ?? new Map(), country.iso3, "state");
-    const headsOfGovernment = currentLeaders(government.get(country.iso3) ?? new Map(), country.iso3, "government");
+    const nextElection =
+      electionsByFolded.get(foldName(record.cia ?? "")) ??
+      electionsByFolded.get(foldName(english.of(record.iso2.toUpperCase()) ?? "")) ??
+      null;
+
+    const country: Country = {
+      iso3: record.iso3,
+      iso2: record.iso2,
+      numeric: record.numeric,
+      name: record.name,
+      sourceUrl,
+      sourceUpdatedAt: page?.dateUpdated ?? null,
+      officialCheck: null,
+      continents: [record.region],
+      government: record.government,
+      ...leaders,
+      nextElection,
+    };
+    const correction = corrections.get(record.iso3);
+    if (!correction) return country;
     return {
-      ...country,
-      headsOfState,
-      headsOfGovernment,
-      nextElection: electionByCountry.get(country.iso2) ?? null,
-      sameLeader: headsOfState.length === 1 && headsOfGovernment.length === 1 && headsOfState[0]?.id === headsOfGovernment[0]?.id,
-      collective: [...headsOfState, ...headsOfGovernment].some((leader) => /Conselho|Council|Presidência|Presidency/i.test(leader.name)),
+      ...correction.apply(country),
+      officialCheck: { source: correction.source, url: correction.url, checkedAt: sourceDate },
     };
   });
+
+  const officialSites = await mapLimit(countries, 8, (country) =>
+    checkOfficialSites(country, sourceDate),
+  );
+  countries.forEach((country, index) => {
+    country.officialSites = officialSites[index] ?? [];
+  });
+
+  const matched = new Set(
+    countries.flatMap((country) => (country.nextElection ? [country.nextElection.id] : [])),
+  );
+  const unmatched = [...elections]
+    .filter(([, election]) => !matched.has(election.id))
+    .map(([name]) => name);
+  if (unmatched.length) console.warn("Eleições sem país correspondente:", unmatched.join(", "));
 
   return {
     generatedAt: now.toISOString(),
     sourceDate,
     countries,
     sources: {
-      ...bundled.sources,
-      electionDatasetVersion: electionData.meta.meta?.dataset_version ?? null,
+      leaders: "CIA World Leaders",
+      leadersUrl: CIA_INDEX_URL,
+      elections: "IFES ElectionGuide",
+      electionsUrl: ELECTION_GUIDE_URL,
+      electionsLicence: "Uso não comercial, com atribuição ao IFES ElectionGuide",
+      electionDatasetVersion: null,
     },
   };
 }

@@ -1,0 +1,2339 @@
+[
+  {
+    "iso3": "AFG",
+    "iso2": "AF",
+    "numeric": "004",
+    "name": "Afeganistão",
+    "region": "Ásia",
+    "cia": "Afghanistan",
+    "government": {
+      "label": "Teocracia (governo talibã, não reconhecido pelos EUA)",
+      "original": "theocratic; the United States does not recognize the Taliban Government"
+    }
+  },
+  {
+    "iso3": "ZAF",
+    "iso2": "ZA",
+    "numeric": "710",
+    "name": "África do Sul",
+    "region": "África",
+    "cia": "South Africa",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "ALB",
+    "iso2": "AL",
+    "numeric": "008",
+    "name": "Albânia",
+    "region": "Europa",
+    "cia": "Albania",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "DEU",
+    "iso2": "DE",
+    "numeric": "276",
+    "name": "Alemanha",
+    "region": "Europa",
+    "cia": "Germany",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "AND",
+    "iso2": "AD",
+    "numeric": "020",
+    "name": "Andorra",
+    "region": "Europa",
+    "cia": "Andorra",
+    "government": {
+      "label": "Democracia parlamentarista com coprincipado",
+      "original": "parliamentary democracy (since March 1993) that retains its chiefs of state in the form of a co-principality; the two princes are the President of France and Bishop of Seu d'Urgell, Spain"
+    }
+  },
+  {
+    "iso3": "AGO",
+    "iso2": "AO",
+    "numeric": "024",
+    "name": "Angola",
+    "region": "África",
+    "cia": "Angola",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "ATG",
+    "iso2": "AG",
+    "numeric": "028",
+    "name": "Antígua e Barbuda",
+    "region": "América do Norte",
+    "cia": "Antigua and Barbuda",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "SAU",
+    "iso2": "SA",
+    "numeric": "682",
+    "name": "Arábia Saudita",
+    "region": "Ásia",
+    "cia": "Saudi Arabia",
+    "government": {
+      "label": "Monarquia absoluta",
+      "original": "absolute monarchy"
+    }
+  },
+  {
+    "iso3": "DZA",
+    "iso2": "DZ",
+    "numeric": "012",
+    "name": "Argélia",
+    "region": "África",
+    "cia": "Algeria",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "ARG",
+    "iso2": "AR",
+    "numeric": "032",
+    "name": "Argentina",
+    "region": "América do Sul",
+    "cia": "Argentina",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "ARM",
+    "iso2": "AM",
+    "numeric": "051",
+    "name": "Armênia",
+    "region": "Ásia",
+    "cia": "Armenia",
+    "government": {
+      "label": "Democracia parlamentarista",
+      "original": "parliamentary democracy; note - constitutional changes adopted in December 2015 transformed the government to a parliamentary system"
+    }
+  },
+  {
+    "iso3": "AUS",
+    "iso2": "AU",
+    "numeric": "036",
+    "name": "Austrália",
+    "region": "Oceania",
+    "cia": "Australia",
+    "government": {
+      "label": "Monarquia constitucional federal parlamentarista (reino da Commonwealth)",
+      "original": "federal parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "AUT",
+    "iso2": "AT",
+    "numeric": "040",
+    "name": "Áustria",
+    "region": "Europa",
+    "cia": "Austria",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "AZE",
+    "iso2": "AZ",
+    "numeric": "031",
+    "name": "Azerbaijão",
+    "region": "Ásia",
+    "cia": "Azerbaijan",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "BHS",
+    "iso2": "BS",
+    "numeric": "044",
+    "name": "Bahamas",
+    "region": "América do Norte",
+    "cia": "Bahamas, The",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "BGD",
+    "iso2": "BD",
+    "numeric": "050",
+    "name": "Bangladesh",
+    "region": "Ásia",
+    "cia": "Bangladesh",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "BRB",
+    "iso2": "BB",
+    "numeric": "052",
+    "name": "Barbados",
+    "region": "América do Norte",
+    "cia": "Barbados",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "BHR",
+    "iso2": "BH",
+    "numeric": "048",
+    "name": "Barein",
+    "region": "Ásia",
+    "cia": "Bahrain",
+    "government": {
+      "label": "Monarquia constitucional",
+      "original": "constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "BEL",
+    "iso2": "BE",
+    "numeric": "056",
+    "name": "Bélgica",
+    "region": "Europa",
+    "cia": "Belgium",
+    "government": {
+      "label": "Monarquia constitucional federal parlamentarista",
+      "original": "federal parliamentary democracy under a constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "BLZ",
+    "iso2": "BZ",
+    "numeric": "084",
+    "name": "Belize",
+    "region": "América do Norte",
+    "cia": "Belize",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy (National Assembly) under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "BEN",
+    "iso2": "BJ",
+    "numeric": "204",
+    "name": "Benin",
+    "region": "África",
+    "cia": "Benin",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "BLR",
+    "iso2": "BY",
+    "numeric": "112",
+    "name": "Bielorrússia",
+    "region": "Europa",
+    "cia": "Belarus",
+    "government": {
+      "label": "Ditadura (república presidencialista no nome)",
+      "original": "presidential republic in name, although in fact a dictatorship"
+    }
+  },
+  {
+    "iso3": "BOL",
+    "iso2": "BO",
+    "numeric": "068",
+    "name": "Bolívia",
+    "region": "América do Sul",
+    "cia": "Bolivia",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "BIH",
+    "iso2": "BA",
+    "numeric": "070",
+    "name": "Bósnia e Herzegovina",
+    "region": "Europa",
+    "cia": "Bosnia and Herzegovina",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "BWA",
+    "iso2": "BW",
+    "numeric": "072",
+    "name": "Botsuana",
+    "region": "África",
+    "cia": "Botswana",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "BRA",
+    "iso2": "BR",
+    "numeric": "076",
+    "name": "Brasil",
+    "region": "América do Sul",
+    "cia": "Brazil",
+    "government": {
+      "label": "República federal presidencialista",
+      "original": "federal presidential republic"
+    }
+  },
+  {
+    "iso3": "BRN",
+    "iso2": "BN",
+    "numeric": "096",
+    "name": "Brunei",
+    "region": "Ásia",
+    "cia": "Brunei",
+    "government": {
+      "label": "Monarquia absoluta (sultanato)",
+      "original": "absolute monarchy or sultanate"
+    }
+  },
+  {
+    "iso3": "BGR",
+    "iso2": "BG",
+    "numeric": "100",
+    "name": "Bulgária",
+    "region": "Europa",
+    "cia": "Bulgaria",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "BFA",
+    "iso2": "BF",
+    "numeric": "854",
+    "name": "Burquina Faso",
+    "region": "África",
+    "cia": "Burkina Faso",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "BDI",
+    "iso2": "BI",
+    "numeric": "108",
+    "name": "Burundi",
+    "region": "África",
+    "cia": "Burundi",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "BTN",
+    "iso2": "BT",
+    "numeric": "064",
+    "name": "Butão",
+    "region": "Ásia",
+    "cia": "Bhutan",
+    "government": {
+      "label": "Monarquia constitucional",
+      "original": "constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "CPV",
+    "iso2": "CV",
+    "numeric": "132",
+    "name": "Cabo Verde",
+    "region": "África",
+    "cia": "Cabo Verde",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "CMR",
+    "iso2": "CM",
+    "numeric": "120",
+    "name": "Camarões",
+    "region": "África",
+    "cia": "Cameroon",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "KHM",
+    "iso2": "KH",
+    "numeric": "116",
+    "name": "Camboja",
+    "region": "Ásia",
+    "cia": "Cambodia",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "CAN",
+    "iso2": "CA",
+    "numeric": "124",
+    "name": "Canadá",
+    "region": "América do Norte",
+    "cia": "Canada",
+    "government": {
+      "label": "Monarquia constitucional federal parlamentarista (reino da Commonwealth)",
+      "original": "federal parliamentary democracy (Parliament of Canada) under a constitutional monarchy; a Commonwealth realm; federal and state authorities and responsibilities regulated in constitution"
+    }
+  },
+  {
+    "iso3": "QAT",
+    "iso2": "QA",
+    "numeric": "634",
+    "name": "Catar",
+    "region": "Ásia",
+    "cia": "Qatar",
+    "government": {
+      "label": "Monarquia absoluta",
+      "original": "absolute monarchy"
+    }
+  },
+  {
+    "iso3": "KAZ",
+    "iso2": "KZ",
+    "numeric": "398",
+    "name": "Cazaquistão",
+    "region": "Ásia",
+    "cia": "Kazakhstan",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "TCD",
+    "iso2": "TD",
+    "numeric": "148",
+    "name": "Chade",
+    "region": "África",
+    "cia": "Chad",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "CHL",
+    "iso2": "CL",
+    "numeric": "152",
+    "name": "Chile",
+    "region": "América do Sul",
+    "cia": "Chile",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "CHN",
+    "iso2": "CN",
+    "numeric": "156",
+    "name": "China",
+    "region": "Ásia",
+    "cia": "China",
+    "government": {
+      "label": "Estado comunista de partido único",
+      "original": "communist party-led state"
+    }
+  },
+  {
+    "iso3": "CYP",
+    "iso2": "CY",
+    "numeric": "196",
+    "name": "Chipre",
+    "region": "Ásia",
+    "cia": "Cyprus",
+    "government": {
+      "label": "República presidencialista",
+      "original": "Republic of Cyprus - presidential republic; self-declared \"Turkish Republic of Northern Cyprus\" (TRNC) - parliamentary republic with enhanced presidency"
+    }
+  },
+  {
+    "iso3": "COL",
+    "iso2": "CO",
+    "numeric": "170",
+    "name": "Colômbia",
+    "region": "América do Sul",
+    "cia": "Colombia",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "COM",
+    "iso2": "KM",
+    "numeric": "174",
+    "name": "Comores",
+    "region": "África",
+    "cia": "Comoros",
+    "government": {
+      "label": "República federal presidencialista",
+      "original": "federal presidential republic"
+    }
+  },
+  {
+    "iso3": "PRK",
+    "iso2": "KP",
+    "numeric": "408",
+    "name": "Coreia do Norte",
+    "region": "Ásia",
+    "cia": "Korea, North",
+    "government": {
+      "label": "Ditadura comunista de partido único",
+      "original": "dictatorship, single-party communist state"
+    }
+  },
+  {
+    "iso3": "KOR",
+    "iso2": "KR",
+    "numeric": "410",
+    "name": "Coreia do Sul",
+    "region": "Ásia",
+    "cia": "Korea, South",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "CIV",
+    "iso2": "CI",
+    "numeric": "384",
+    "name": "Costa do Marfim",
+    "region": "África",
+    "cia": "Cote d'Ivoire",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "CRI",
+    "iso2": "CR",
+    "numeric": "188",
+    "name": "Costa Rica",
+    "region": "América do Norte",
+    "cia": "Costa Rica",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "HRV",
+    "iso2": "HR",
+    "numeric": "191",
+    "name": "Croácia",
+    "region": "Europa",
+    "cia": "Croatia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "CUB",
+    "iso2": "CU",
+    "numeric": "192",
+    "name": "Cuba",
+    "region": "América do Norte",
+    "cia": "Cuba",
+    "government": {
+      "label": "Estado comunista",
+      "original": "communist state"
+    }
+  },
+  {
+    "iso3": "DNK",
+    "iso2": "DK",
+    "numeric": "208",
+    "name": "Dinamarca",
+    "region": "Europa",
+    "cia": "Denmark",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "DJI",
+    "iso2": "DJ",
+    "numeric": "262",
+    "name": "Djibuti",
+    "region": "África",
+    "cia": "Djibouti",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "DMA",
+    "iso2": "DM",
+    "numeric": "212",
+    "name": "Dominica",
+    "region": "América do Norte",
+    "cia": "Dominica",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "EGY",
+    "iso2": "EG",
+    "numeric": "818",
+    "name": "Egito",
+    "region": "África",
+    "cia": "Egypt",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "SLV",
+    "iso2": "SV",
+    "numeric": "222",
+    "name": "El Salvador",
+    "region": "América do Norte",
+    "cia": "El Salvador",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "ARE",
+    "iso2": "AE",
+    "numeric": "784",
+    "name": "Emirados Árabes Unidos",
+    "region": "Ásia",
+    "cia": "United Arab Emirates",
+    "government": {
+      "label": "Federação de monarquias",
+      "original": "federation of monarchies"
+    }
+  },
+  {
+    "iso3": "ECU",
+    "iso2": "EC",
+    "numeric": "218",
+    "name": "Equador",
+    "region": "América do Sul",
+    "cia": "Ecuador",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "ERI",
+    "iso2": "ER",
+    "numeric": "232",
+    "name": "Eritreia",
+    "region": "África",
+    "cia": "Eritrea",
+    "government": {
+      "label": "Regime autoritário",
+      "original": "authoritarian"
+    }
+  },
+  {
+    "iso3": "SVK",
+    "iso2": "SK",
+    "numeric": "703",
+    "name": "Eslováquia",
+    "region": "Europa",
+    "cia": "Slovakia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "SVN",
+    "iso2": "SI",
+    "numeric": "705",
+    "name": "Eslovênia",
+    "region": "Europa",
+    "cia": "Slovenia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "ESP",
+    "iso2": "ES",
+    "numeric": "724",
+    "name": "Espanha",
+    "region": "Europa",
+    "cia": "Spain",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "SWZ",
+    "iso2": "SZ",
+    "numeric": "748",
+    "name": "Essuatíni",
+    "region": "África",
+    "cia": "Eswatini",
+    "government": {
+      "label": "Monarquia absoluta",
+      "original": "absolute monarchy"
+    }
+  },
+  {
+    "iso3": "USA",
+    "iso2": "US",
+    "numeric": "840",
+    "name": "Estados Unidos",
+    "region": "América do Norte",
+    "cia": null,
+    "government": {
+      "label": "República federal constitucional",
+      "original": "constitutional federal republic"
+    }
+  },
+  {
+    "iso3": "EST",
+    "iso2": "EE",
+    "numeric": "233",
+    "name": "Estônia",
+    "region": "Europa",
+    "cia": "Estonia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "ETH",
+    "iso2": "ET",
+    "numeric": "231",
+    "name": "Etiópia",
+    "region": "África",
+    "cia": "Ethiopia",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "FJI",
+    "iso2": "FJ",
+    "numeric": "242",
+    "name": "Fiji",
+    "region": "Oceania",
+    "cia": "Fiji",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "PHL",
+    "iso2": "PH",
+    "numeric": "608",
+    "name": "Filipinas",
+    "region": "Ásia",
+    "cia": "Philippines",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "FIN",
+    "iso2": "FI",
+    "numeric": "246",
+    "name": "Finlândia",
+    "region": "Europa",
+    "cia": "Finland",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "FRA",
+    "iso2": "FR",
+    "numeric": "250",
+    "name": "França",
+    "region": "Europa",
+    "cia": "France",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "GAB",
+    "iso2": "GA",
+    "numeric": "266",
+    "name": "Gabão",
+    "region": "África",
+    "cia": "Gabon",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "GMB",
+    "iso2": "GM",
+    "numeric": "270",
+    "name": "Gâmbia",
+    "region": "África",
+    "cia": "Gambia, The",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "GHA",
+    "iso2": "GH",
+    "numeric": "288",
+    "name": "Gana",
+    "region": "África",
+    "cia": "Ghana",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "GEO",
+    "iso2": "GE",
+    "numeric": "268",
+    "name": "Geórgia",
+    "region": "Ásia",
+    "cia": "Georgia",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "GRD",
+    "iso2": "GD",
+    "numeric": "308",
+    "name": "Granada",
+    "region": "América do Norte",
+    "cia": "Grenada",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "GRC",
+    "iso2": "GR",
+    "numeric": "300",
+    "name": "Grécia",
+    "region": "Europa",
+    "cia": "Greece",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "GTM",
+    "iso2": "GT",
+    "numeric": "320",
+    "name": "Guatemala",
+    "region": "América do Norte",
+    "cia": "Guatemala",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "GUY",
+    "iso2": "GY",
+    "numeric": "328",
+    "name": "Guiana",
+    "region": "América do Sul",
+    "cia": "Guyana",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "GIN",
+    "iso2": "GN",
+    "numeric": "324",
+    "name": "Guiné",
+    "region": "África",
+    "cia": "Guinea",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "GNQ",
+    "iso2": "GQ",
+    "numeric": "226",
+    "name": "Guiné Equatorial",
+    "region": "África",
+    "cia": "Equatorial Guinea",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "GNB",
+    "iso2": "GW",
+    "numeric": "624",
+    "name": "Guiné-Bissau",
+    "region": "África",
+    "cia": "Guinea-Bissau",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "HTI",
+    "iso2": "HT",
+    "numeric": "332",
+    "name": "Haiti",
+    "region": "América do Norte",
+    "cia": "Haiti",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "HND",
+    "iso2": "HN",
+    "numeric": "340",
+    "name": "Honduras",
+    "region": "América do Norte",
+    "cia": "Honduras",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "HUN",
+    "iso2": "HU",
+    "numeric": "348",
+    "name": "Hungria",
+    "region": "Europa",
+    "cia": "Hungary",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "YEM",
+    "iso2": "YE",
+    "numeric": "887",
+    "name": "Iêmen",
+    "region": "Ásia",
+    "cia": "Yemen",
+    "government": {
+      "label": "Em transição",
+      "original": "in transition"
+    }
+  },
+  {
+    "iso3": "MHL",
+    "iso2": "MH",
+    "numeric": "584",
+    "name": "Ilhas Marshall",
+    "region": "Oceania",
+    "cia": "Marshall Islands",
+    "government": {
+      "label": "Sistema misto presidencial-parlamentar em livre associação com os EUA",
+      "original": "mixed presidential-parliamentary system in free association with the US"
+    }
+  },
+  {
+    "iso3": "SLB",
+    "iso2": "SB",
+    "numeric": "090",
+    "name": "Ilhas Salomão",
+    "region": "Oceania",
+    "cia": "Solomon Islands",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "IND",
+    "iso2": "IN",
+    "numeric": "356",
+    "name": "Índia",
+    "region": "Ásia",
+    "cia": "India",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "IDN",
+    "iso2": "ID",
+    "numeric": "360",
+    "name": "Indonésia",
+    "region": "Ásia",
+    "cia": "Indonesia",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "IRN",
+    "iso2": "IR",
+    "numeric": "364",
+    "name": "Irã",
+    "region": "Ásia",
+    "cia": "Iran",
+    "government": {
+      "label": "República teocrática",
+      "original": "theocratic republic"
+    }
+  },
+  {
+    "iso3": "IRQ",
+    "iso2": "IQ",
+    "numeric": "368",
+    "name": "Iraque",
+    "region": "Ásia",
+    "cia": "Iraq",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "IRL",
+    "iso2": "IE",
+    "numeric": "372",
+    "name": "Irlanda",
+    "region": "Europa",
+    "cia": "Ireland",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "ISL",
+    "iso2": "IS",
+    "numeric": "352",
+    "name": "Islândia",
+    "region": "Europa",
+    "cia": "Iceland",
+    "government": {
+      "label": "República parlamentarista unitária",
+      "original": "unitary parliamentary republic"
+    }
+  },
+  {
+    "iso3": "ISR",
+    "iso2": "IL",
+    "numeric": "376",
+    "name": "Israel",
+    "region": "Ásia",
+    "cia": "Israel",
+    "government": {
+      "label": "Democracia parlamentarista",
+      "original": "parliamentary democracy"
+    }
+  },
+  {
+    "iso3": "ITA",
+    "iso2": "IT",
+    "numeric": "380",
+    "name": "Itália",
+    "region": "Europa",
+    "cia": "Italy",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "JAM",
+    "iso2": "JM",
+    "numeric": "388",
+    "name": "Jamaica",
+    "region": "América do Norte",
+    "cia": "Jamaica",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy (Parliament) under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "JPN",
+    "iso2": "JP",
+    "numeric": "392",
+    "name": "Japão",
+    "region": "Ásia",
+    "cia": "Japan",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "JOR",
+    "iso2": "JO",
+    "numeric": "400",
+    "name": "Jordânia",
+    "region": "Ásia",
+    "cia": "Jordan",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "KWT",
+    "iso2": "KW",
+    "numeric": "414",
+    "name": "Kuwait",
+    "region": "Ásia",
+    "cia": "Kuwait",
+    "government": {
+      "label": "Monarquia constitucional (emirado)",
+      "original": "constitutional monarchy (emirate)"
+    }
+  },
+  {
+    "iso3": "LAO",
+    "iso2": "LA",
+    "numeric": "418",
+    "name": "Laos",
+    "region": "Ásia",
+    "cia": "Laos",
+    "government": {
+      "label": "Estado comunista de partido único",
+      "original": "communist party-led state"
+    }
+  },
+  {
+    "iso3": "LSO",
+    "iso2": "LS",
+    "numeric": "426",
+    "name": "Lesoto",
+    "region": "África",
+    "cia": "Lesotho",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "LVA",
+    "iso2": "LV",
+    "numeric": "428",
+    "name": "Letônia",
+    "region": "Europa",
+    "cia": "Latvia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "LBN",
+    "iso2": "LB",
+    "numeric": "422",
+    "name": "Líbano",
+    "region": "Ásia",
+    "cia": "Lebanon",
+    "government": {
+      "label": "República democrática parlamentarista",
+      "original": "parliamentary democratic republic"
+    }
+  },
+  {
+    "iso3": "LBR",
+    "iso2": "LR",
+    "numeric": "430",
+    "name": "Libéria",
+    "region": "África",
+    "cia": "Liberia",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "LBY",
+    "iso2": "LY",
+    "numeric": "434",
+    "name": "Líbia",
+    "region": "África",
+    "cia": "Libya",
+    "government": {
+      "label": "Em transição",
+      "original": "in transition"
+    }
+  },
+  {
+    "iso3": "LIE",
+    "iso2": "LI",
+    "numeric": "438",
+    "name": "Liechtenstein",
+    "region": "Europa",
+    "cia": "Liechtenstein",
+    "government": {
+      "label": "Monarquia constitucional",
+      "original": "constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "LTU",
+    "iso2": "LT",
+    "numeric": "440",
+    "name": "Lituânia",
+    "region": "Europa",
+    "cia": "Lithuania",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "LUX",
+    "iso2": "LU",
+    "numeric": "442",
+    "name": "Luxemburgo",
+    "region": "Europa",
+    "cia": "Luxembourg",
+    "government": {
+      "label": "Monarquia constitucional",
+      "original": "constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "MKD",
+    "iso2": "MK",
+    "numeric": "807",
+    "name": "Macedônia do Norte",
+    "region": "Europa",
+    "cia": "North Macedonia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "MDG",
+    "iso2": "MG",
+    "numeric": "450",
+    "name": "Madagascar",
+    "region": "África",
+    "cia": "Madagascar",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "MYS",
+    "iso2": "MY",
+    "numeric": "458",
+    "name": "Malásia",
+    "region": "Ásia",
+    "cia": "Malaysia",
+    "government": {
+      "label": "Monarquia constitucional federal parlamentarista",
+      "original": "federal parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "MWI",
+    "iso2": "MW",
+    "numeric": "454",
+    "name": "Malaui",
+    "region": "África",
+    "cia": "Malawi",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "MDV",
+    "iso2": "MV",
+    "numeric": "462",
+    "name": "Maldivas",
+    "region": "Ásia",
+    "cia": "Maldives",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "MLI",
+    "iso2": "ML",
+    "numeric": "466",
+    "name": "Mali",
+    "region": "África",
+    "cia": "Mali",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "MLT",
+    "iso2": "MT",
+    "numeric": "470",
+    "name": "Malta",
+    "region": "Europa",
+    "cia": "Malta",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "MAR",
+    "iso2": "MA",
+    "numeric": "504",
+    "name": "Marrocos",
+    "region": "África",
+    "cia": "Morocco",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "MUS",
+    "iso2": "MU",
+    "numeric": "480",
+    "name": "Maurício",
+    "region": "África",
+    "cia": "Mauritius",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "MRT",
+    "iso2": "MR",
+    "numeric": "478",
+    "name": "Mauritânia",
+    "region": "África",
+    "cia": "Mauritania",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "MEX",
+    "iso2": "MX",
+    "numeric": "484",
+    "name": "México",
+    "region": "América do Norte",
+    "cia": "Mexico",
+    "government": {
+      "label": "República federal presidencialista",
+      "original": "federal presidential republic"
+    }
+  },
+  {
+    "iso3": "MMR",
+    "iso2": "MM",
+    "numeric": "104",
+    "name": "Mianmar",
+    "region": "Ásia",
+    "cia": "Burma",
+    "government": {
+      "label": "Regime militar",
+      "original": "military regime"
+    }
+  },
+  {
+    "iso3": "FSM",
+    "iso2": "FM",
+    "numeric": "583",
+    "name": "Micronésia",
+    "region": "Oceania",
+    "cia": "Micronesia, Federated States of",
+    "government": {
+      "label": "República federal em livre associação com os EUA",
+      "original": "federal republic in free association with the US"
+    }
+  },
+  {
+    "iso3": "MOZ",
+    "iso2": "MZ",
+    "numeric": "508",
+    "name": "Moçambique",
+    "region": "África",
+    "cia": "Mozambique",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "MDA",
+    "iso2": "MD",
+    "numeric": "498",
+    "name": "Moldávia",
+    "region": "Europa",
+    "cia": "Moldova",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "MCO",
+    "iso2": "MC",
+    "numeric": "492",
+    "name": "Mônaco",
+    "region": "Europa",
+    "cia": "Monaco",
+    "government": {
+      "label": "Monarquia constitucional",
+      "original": "constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "MNG",
+    "iso2": "MN",
+    "numeric": "496",
+    "name": "Mongólia",
+    "region": "Ásia",
+    "cia": "Mongolia",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "MNE",
+    "iso2": "ME",
+    "numeric": "499",
+    "name": "Montenegro",
+    "region": "Europa",
+    "cia": "Montenegro",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "NAM",
+    "iso2": "NA",
+    "numeric": "516",
+    "name": "Namíbia",
+    "region": "África",
+    "cia": "Namibia",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "NRU",
+    "iso2": "NR",
+    "numeric": "520",
+    "name": "Nauru",
+    "region": "Oceania",
+    "cia": "Nauru",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "NPL",
+    "iso2": "NP",
+    "numeric": "524",
+    "name": "Nepal",
+    "region": "Ásia",
+    "cia": "Nepal",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "NIC",
+    "iso2": "NI",
+    "numeric": "558",
+    "name": "Nicarágua",
+    "region": "América do Norte",
+    "cia": "Nicaragua",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "NER",
+    "iso2": "NE",
+    "numeric": "562",
+    "name": "Níger",
+    "region": "África",
+    "cia": "Niger",
+    "government": {
+      "label": "Regime militar de transição (antes, república semipresidencialista)",
+      "original": "formerly, semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "NGA",
+    "iso2": "NG",
+    "numeric": "566",
+    "name": "Nigéria",
+    "region": "África",
+    "cia": "Nigeria",
+    "government": {
+      "label": "República federal presidencialista",
+      "original": "federal presidential republic"
+    }
+  },
+  {
+    "iso3": "NOR",
+    "iso2": "NO",
+    "numeric": "578",
+    "name": "Noruega",
+    "region": "Europa",
+    "cia": "Norway",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "NZL",
+    "iso2": "NZ",
+    "numeric": "554",
+    "name": "Nova Zelândia",
+    "region": "Oceania",
+    "cia": "New Zealand",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "OMN",
+    "iso2": "OM",
+    "numeric": "512",
+    "name": "Omã",
+    "region": "Ásia",
+    "cia": "Oman",
+    "government": {
+      "label": "Monarquia absoluta",
+      "original": "absolute monarchy"
+    }
+  },
+  {
+    "iso3": "NLD",
+    "iso2": "NL",
+    "numeric": "528",
+    "name": "Países Baixos",
+    "region": "Europa",
+    "cia": "Netherlands",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy; part of the Kingdom of the Netherlands"
+    }
+  },
+  {
+    "iso3": "PLW",
+    "iso2": "PW",
+    "numeric": "585",
+    "name": "Palau",
+    "region": "Oceania",
+    "cia": "Palau",
+    "government": {
+      "label": "República presidencialista em livre associação com os EUA",
+      "original": "presidential republic in free association with the US"
+    }
+  },
+  {
+    "iso3": "PSE",
+    "iso2": "PS",
+    "numeric": "275",
+    "name": "Palestina",
+    "region": "Ásia",
+    "cia": null,
+    "government": null
+  },
+  {
+    "iso3": "PAN",
+    "iso2": "PA",
+    "numeric": "591",
+    "name": "Panamá",
+    "region": "América do Norte",
+    "cia": "Panama",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "PNG",
+    "iso2": "PG",
+    "numeric": "598",
+    "name": "Papua-Nova Guiné",
+    "region": "Oceania",
+    "cia": "Papua New Guinea",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "PAK",
+    "iso2": "PK",
+    "numeric": "586",
+    "name": "Paquistão",
+    "region": "Ásia",
+    "cia": "Pakistan",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "PRY",
+    "iso2": "PY",
+    "numeric": "600",
+    "name": "Paraguai",
+    "region": "América do Sul",
+    "cia": "Paraguay",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "PER",
+    "iso2": "PE",
+    "numeric": "604",
+    "name": "Peru",
+    "region": "América do Sul",
+    "cia": "Peru",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "POL",
+    "iso2": "PL",
+    "numeric": "616",
+    "name": "Polônia",
+    "region": "Europa",
+    "cia": "Poland",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "PRT",
+    "iso2": "PT",
+    "numeric": "620",
+    "name": "Portugal",
+    "region": "Europa",
+    "cia": "Portugal",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "KEN",
+    "iso2": "KE",
+    "numeric": "404",
+    "name": "Quênia",
+    "region": "África",
+    "cia": "Kenya",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "KGZ",
+    "iso2": "KG",
+    "numeric": "417",
+    "name": "Quirguistão",
+    "region": "Ásia",
+    "cia": "Kyrgyzstan",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "KIR",
+    "iso2": "KI",
+    "numeric": "296",
+    "name": "Quiribati",
+    "region": "Oceania",
+    "cia": "Kiribati",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "GBR",
+    "iso2": "GB",
+    "numeric": "826",
+    "name": "Reino Unido",
+    "region": "Europa",
+    "cia": "United Kingdom",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "CAF",
+    "iso2": "CF",
+    "numeric": "140",
+    "name": "República Centro-Africana",
+    "region": "África",
+    "cia": "Central African Republic",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "COD",
+    "iso2": "CD",
+    "numeric": "180",
+    "name": "República Democrática do Congo",
+    "region": "África",
+    "cia": "Congo, Democratic Republic of the",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "COG",
+    "iso2": "CG",
+    "numeric": "178",
+    "name": "República do Congo",
+    "region": "África",
+    "cia": "Congo, Republic of the",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "DOM",
+    "iso2": "DO",
+    "numeric": "214",
+    "name": "República Dominicana",
+    "region": "América do Norte",
+    "cia": "Dominican Republic",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "ROU",
+    "iso2": "RO",
+    "numeric": "642",
+    "name": "Romênia",
+    "region": "Europa",
+    "cia": "Romania",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "RWA",
+    "iso2": "RW",
+    "numeric": "646",
+    "name": "Ruanda",
+    "region": "África",
+    "cia": "Rwanda",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "RUS",
+    "iso2": "RU",
+    "numeric": "643",
+    "name": "Rússia",
+    "region": "Europa",
+    "cia": "Russia",
+    "government": {
+      "label": "Federação semipresidencialista",
+      "original": "semi-presidential federation"
+    }
+  },
+  {
+    "iso3": "WSM",
+    "iso2": "WS",
+    "numeric": "882",
+    "name": "Samoa",
+    "region": "Oceania",
+    "cia": "Samoa",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "SMR",
+    "iso2": "SM",
+    "numeric": "674",
+    "name": "San Marino",
+    "region": "Europa",
+    "cia": "San Marino",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "LCA",
+    "iso2": "LC",
+    "numeric": "662",
+    "name": "Santa Lúcia",
+    "region": "América do Norte",
+    "cia": "Saint Lucia",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "KNA",
+    "iso2": "KN",
+    "numeric": "659",
+    "name": "São Cristóvão e Névis",
+    "region": "América do Norte",
+    "cia": "Saint Kitts and Nevis",
+    "government": {
+      "label": "Monarquia constitucional federal parlamentarista (reino da Commonwealth)",
+      "original": "federal parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "STP",
+    "iso2": "ST",
+    "numeric": "678",
+    "name": "São Tomé e Príncipe",
+    "region": "África",
+    "cia": "Sao Tome and Principe",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "VCT",
+    "iso2": "VC",
+    "numeric": "670",
+    "name": "São Vicente e Granadinas",
+    "region": "América do Norte",
+    "cia": "Saint Vincent and the Grenadines",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "SYC",
+    "iso2": "SC",
+    "numeric": "690",
+    "name": "Seicheles",
+    "region": "África",
+    "cia": "Seychelles",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "SEN",
+    "iso2": "SN",
+    "numeric": "686",
+    "name": "Senegal",
+    "region": "África",
+    "cia": "Senegal",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "SLE",
+    "iso2": "SL",
+    "numeric": "694",
+    "name": "Serra Leoa",
+    "region": "África",
+    "cia": "Sierra Leone",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "SRB",
+    "iso2": "RS",
+    "numeric": "688",
+    "name": "Sérvia",
+    "region": "Europa",
+    "cia": "Serbia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "SGP",
+    "iso2": "SG",
+    "numeric": "702",
+    "name": "Singapura",
+    "region": "Ásia",
+    "cia": "Singapore",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "SYR",
+    "iso2": "SY",
+    "numeric": "760",
+    "name": "Síria",
+    "region": "Ásia",
+    "cia": "Syria",
+    "government": {
+      "label": "República presidencialista de transição",
+      "original": "transitional presidential republic"
+    }
+  },
+  {
+    "iso3": "SOM",
+    "iso2": "SO",
+    "numeric": "706",
+    "name": "Somália",
+    "region": "África",
+    "cia": "Somalia",
+    "government": {
+      "label": "República federal parlamentarista",
+      "original": "federal parliamentary republic"
+    }
+  },
+  {
+    "iso3": "LKA",
+    "iso2": "LK",
+    "numeric": "144",
+    "name": "Sri Lanka",
+    "region": "Ásia",
+    "cia": "Sri Lanka",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "SDN",
+    "iso2": "SD",
+    "numeric": "729",
+    "name": "Sudão",
+    "region": "África",
+    "cia": "Sudan",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "SSD",
+    "iso2": "SS",
+    "numeric": "728",
+    "name": "Sudão do Sul",
+    "region": "África",
+    "cia": "South Sudan",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "SWE",
+    "iso2": "SE",
+    "numeric": "752",
+    "name": "Suécia",
+    "region": "Europa",
+    "cia": "Sweden",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista",
+      "original": "parliamentary constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "CHE",
+    "iso2": "CH",
+    "numeric": "756",
+    "name": "Suíça",
+    "region": "Europa",
+    "cia": "Switzerland",
+    "government": {
+      "label": "República federal (formalmente uma confederação)",
+      "original": "federal republic (formally a confederation)"
+    }
+  },
+  {
+    "iso3": "SUR",
+    "iso2": "SR",
+    "numeric": "740",
+    "name": "Suriname",
+    "region": "América do Sul",
+    "cia": "Suriname",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "TJK",
+    "iso2": "TJ",
+    "numeric": "762",
+    "name": "Tadjiquistão",
+    "region": "Ásia",
+    "cia": "Tajikistan",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "THA",
+    "iso2": "TH",
+    "numeric": "764",
+    "name": "Tailândia",
+    "region": "Ásia",
+    "cia": "Thailand",
+    "government": {
+      "label": "Monarquia constitucional",
+      "original": "constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "TZA",
+    "iso2": "TZ",
+    "numeric": "834",
+    "name": "Tanzânia",
+    "region": "África",
+    "cia": "Tanzania",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "CZE",
+    "iso2": "CZ",
+    "numeric": "203",
+    "name": "Tchéquia",
+    "region": "Europa",
+    "cia": "Czechia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "TLS",
+    "iso2": "TL",
+    "numeric": "626",
+    "name": "Timor-Leste",
+    "region": "Ásia",
+    "cia": "Timor-Leste",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "TGO",
+    "iso2": "TG",
+    "numeric": "768",
+    "name": "Togo",
+    "region": "África",
+    "cia": "Togo",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "TON",
+    "iso2": "TO",
+    "numeric": "776",
+    "name": "Tonga",
+    "region": "Oceania",
+    "cia": "Tonga",
+    "government": {
+      "label": "Monarquia constitucional",
+      "original": "constitutional monarchy"
+    }
+  },
+  {
+    "iso3": "TTO",
+    "iso2": "TT",
+    "numeric": "780",
+    "name": "Trinidad e Tobago",
+    "region": "América do Norte",
+    "cia": "Trinidad and Tobago",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "TUN",
+    "iso2": "TN",
+    "numeric": "788",
+    "name": "Tunísia",
+    "region": "África",
+    "cia": "Tunisia",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "TKM",
+    "iso2": "TM",
+    "numeric": "795",
+    "name": "Turcomenistão",
+    "region": "Ásia",
+    "cia": "Turkmenistan",
+    "government": {
+      "label": "República presidencialista autoritária",
+      "original": "presidential republic; authoritarian"
+    }
+  },
+  {
+    "iso3": "TUR",
+    "iso2": "TR",
+    "numeric": "792",
+    "name": "Turquia",
+    "region": "Ásia",
+    "cia": "Turkey",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "TUV",
+    "iso2": "TV",
+    "numeric": "798",
+    "name": "Tuvalu",
+    "region": "Oceania",
+    "cia": "Tuvalu",
+    "government": {
+      "label": "Monarquia constitucional parlamentarista (reino da Commonwealth)",
+      "original": "parliamentary democracy under a constitutional monarchy; a Commonwealth realm"
+    }
+  },
+  {
+    "iso3": "UKR",
+    "iso2": "UA",
+    "numeric": "804",
+    "name": "Ucrânia",
+    "region": "Europa",
+    "cia": "Ukraine",
+    "government": {
+      "label": "República semipresidencialista",
+      "original": "semi-presidential republic"
+    }
+  },
+  {
+    "iso3": "UGA",
+    "iso2": "UG",
+    "numeric": "800",
+    "name": "Uganda",
+    "region": "África",
+    "cia": "Uganda",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "URY",
+    "iso2": "UY",
+    "numeric": "858",
+    "name": "Uruguai",
+    "region": "América do Sul",
+    "cia": "Uruguay",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "UZB",
+    "iso2": "UZ",
+    "numeric": "860",
+    "name": "Uzbequistão",
+    "region": "Ásia",
+    "cia": "Uzbekistan",
+    "government": {
+      "label": "República presidencialista altamente autoritária",
+      "original": "presidential republic; highly authoritarian"
+    }
+  },
+  {
+    "iso3": "VUT",
+    "iso2": "VU",
+    "numeric": "548",
+    "name": "Vanuatu",
+    "region": "Oceania",
+    "cia": "Vanuatu",
+    "government": {
+      "label": "República parlamentarista",
+      "original": "parliamentary republic"
+    }
+  },
+  {
+    "iso3": "VAT",
+    "iso2": "VA",
+    "numeric": "336",
+    "name": "Vaticano",
+    "region": "Europa",
+    "cia": "Holy See (Vatican City)",
+    "government": {
+      "label": "Monarquia eletiva eclesiástica (absoluta)",
+      "original": "ecclesiastical elective monarchy; self-described as an \"absolute monarchy\""
+    }
+  },
+  {
+    "iso3": "VEN",
+    "iso2": "VE",
+    "numeric": "862",
+    "name": "Venezuela",
+    "region": "América do Sul",
+    "cia": "Venezuela",
+    "government": {
+      "label": "República federal presidencialista",
+      "original": "federal presidential republic"
+    }
+  },
+  {
+    "iso3": "VNM",
+    "iso2": "VN",
+    "numeric": "704",
+    "name": "Vietnã",
+    "region": "Ásia",
+    "cia": "Vietnam",
+    "government": {
+      "label": "Estado comunista de partido único",
+      "original": "communist party-led state"
+    }
+  },
+  {
+    "iso3": "ZMB",
+    "iso2": "ZM",
+    "numeric": "894",
+    "name": "Zâmbia",
+    "region": "África",
+    "cia": "Zambia",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  },
+  {
+    "iso3": "ZWE",
+    "iso2": "ZW",
+    "numeric": "716",
+    "name": "Zimbábue",
+    "region": "África",
+    "cia": "Zimbabwe",
+    "government": {
+      "label": "República presidencialista",
+      "original": "presidential republic"
+    }
+  }
+]

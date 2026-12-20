@@ -4,6 +4,12 @@ import type { Database } from "@/integrations/supabase/types";
 import type { AtlasSnapshot } from "./atlas-types";
 
 export const getAtlasSnapshot = createServerFn({ method: "GET" }).handler(async () => {
+  // `npm run dev:local` lê o banco SQLite local em vez do Lovable Cloud.
+  if (import.meta.env.DEV && import.meta.env.MODE === "localdb") {
+    const { readLocalSnapshot } = await import("./atlas-local-db.server");
+    return readLocalSnapshot();
+  }
+
   const url = process.env["SUPABASE_URL"];
   const key = process.env["SUPABASE_PUBLISHABLE_KEY"];
   if (!url || !key) return null;

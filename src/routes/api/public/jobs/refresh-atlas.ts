@@ -19,13 +19,16 @@ export const Route = createFileRoute("/api/public/jobs/refresh-atlas")({
           return Response.json({ error: "JSON body is required" }, { status: 400 });
         }
         const parsed = bodySchema.safeParse(body);
-        if (!parsed.success) return Response.json({ error: "Invalid refresh request" }, { status: 400 });
+        if (!parsed.success)
+          return Response.json({ error: "Invalid refresh request" }, { status: 400 });
 
         try {
           const { buildAtlasSnapshot } = await import("@/lib/atlas-refresh.server");
           const snapshot = await buildAtlasSnapshot();
           if (snapshot.countries.length !== 195) {
-            throw new Error(`Atualização recusada: esperados 195 países, recebidos ${snapshot.countries.length}`);
+            throw new Error(
+              `Atualização recusada: esperados 195 países, recebidos ${snapshot.countries.length}`,
+            );
           }
           const { supabaseAdmin } = await import("@/integrations/supabase/client.server");
           const { error } = await supabaseAdmin.from("atlas_snapshots").upsert({
@@ -33,8 +36,8 @@ export const Route = createFileRoute("/api/public/jobs/refresh-atlas")({
             payload: snapshot as unknown as NonNullable<Json>,
             refreshed_at: snapshot.generatedAt,
             source_versions: {
-              wikidata: snapshot.sourceDate,
-              election_index: snapshot.sources.electionDatasetVersion,
+              cia_world_leaders: snapshot.sourceDate,
+              ifes_electionguide: snapshot.sourceDate,
             },
           });
           if (error) throw new Error(`Falha ao salvar a atualização: ${error.message}`);
@@ -46,7 +49,8 @@ export const Route = createFileRoute("/api/public/jobs/refresh-atlas")({
             elections: snapshot.countries.filter((country) => country.nextElection).length,
           });
         } catch (error) {
-          const message = error instanceof Error ? error.message : "Erro desconhecido na atualização";
+          const message =
+            error instanceof Error ? error.message : "Erro desconhecido na atualização";
           console.error("Weekly atlas refresh failed:", message);
           return Response.json({ success: false, error: message }, { status: 502 });
         }

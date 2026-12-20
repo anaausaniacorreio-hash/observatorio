@@ -1,4 +1,4 @@
-# Atlas do Poder
+# Observatório
 
 - [x] Obter e normalizar dados públicos dos 195 países e seus líderes.
 - [x] Criar o sistema visual editorial e o mapa mundial interativo.

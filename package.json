@@ -5,13 +5,20 @@
   "type": "module",
   "scripts": {
     "dev": "vite dev",
+    "dev:local": "vite dev --mode localdb",
     "build": "vite build",
     "build:dev": "vite build --mode development",
     "preview": "vite preview",
     "lint": "eslint .",
     "format": "prettier --write .",
     "test": "vitest run",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "db:seed": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs seed",
+    "db:scenario": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs scenario",
+    "db:export": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs export",
+    "db:import": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs import",
+    "db:status": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs status",
+    "db:refresh": "tsx --tsconfig tsconfig.json scripts/refresh-local.ts"
   },
   "overrides": {
     "rolldown": "1.2.1",

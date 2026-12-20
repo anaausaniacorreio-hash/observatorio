@@ -34,40 +34,82 @@
   --font-display: "Newsreader", Georgia, serif;
 }
 
-:root {
+/* Tema escuro (padrão): azul quase preto, faixas ardósia, texto branco, destaque ciano.
+   A moldura do mapa (.map-shell) e o menu lateral usam sempre este tema, também no modo claro. */
+:root,
+.light .map-shell,
+.light .side-nav {
   color-scheme: dark;
-  --radius: 0.75rem;
-  --background: oklch(0.19 0.022 164);
-  --foreground: oklch(0.93 0.018 88);
-  --card: oklch(0.225 0.024 163);
-  --card-foreground: oklch(0.93 0.018 88);
-  --popover: oklch(0.225 0.024 163);
-  --popover-foreground: oklch(0.93 0.018 88);
-  --primary: oklch(0.72 0.12 158);
-  --primary-foreground: oklch(0.17 0.024 164);
-  --secondary: oklch(0.29 0.033 162);
-  --secondary-foreground: oklch(0.93 0.018 88);
-  --muted: oklch(0.27 0.027 162);
-  --muted-foreground: oklch(0.69 0.026 155);
-  --accent: oklch(0.74 0.15 47);
-  --accent-foreground: oklch(0.19 0.022 164);
+  --background: oklch(0.135 0.03 262);
+  --foreground: oklch(0.96 0.008 240);
+  --card: oklch(0.175 0.034 260);
+  --card-foreground: oklch(0.96 0.008 240);
+  --popover: oklch(0.175 0.034 260);
+  --popover-foreground: oklch(0.96 0.008 240);
+  --primary: oklch(0.78 0.095 192);
+  --primary-foreground: oklch(0.135 0.03 262);
+  --secondary: oklch(0.29 0.032 252);
+  --secondary-foreground: oklch(0.96 0.008 240);
+  --muted: oklch(0.23 0.032 258);
+  --muted-foreground: oklch(0.72 0.03 245);
+  --accent: oklch(0.84 0.085 190);
+  --accent-foreground: oklch(0.135 0.03 262);
   --destructive: oklch(0.65 0.19 28);
-  --destructive-foreground: oklch(0.96 0.015 88);
-  --border: oklch(0.36 0.032 161);
-  --input: oklch(0.36 0.032 161);
-  --ring: oklch(0.7 0.11 158);
-  --surface-deep: oklch(0.28 0.045 163);
-  --surface-deep-foreground: oklch(0.94 0.019 87);
-  --map-water: oklch(0.215 0.03 177);
-  --map-separated: oklch(0.52 0.08 160);
-  --map-executive: oklch(0.58 0.115 43);
-  --map-collective: oklch(0.68 0.12 85);
-  --map-unknown: oklch(0.4 0.022 164);
-  --map-boundary: oklch(0.23 0.023 164);
-  --map-selected-stroke: oklch(0.91 0.03 88);
-  --map-hover: oklch(0.82 0.1 156);
-  --shadow-soft: 0 24px 70px -36px oklch(0.05 0.02 164 / 75%);
-  --shadow-card: 0 12px 36px -24px oklch(0.05 0.02 164 / 65%);
+  --destructive-foreground: oklch(0.96 0.008 240);
+  --border: oklch(0.29 0.03 256);
+  --input: oklch(0.29 0.03 256);
+  --ring: oklch(0.78 0.095 192);
+  --surface-deep: oklch(0.22 0.036 258);
+  --surface-deep-foreground: oklch(0.96 0.008 240);
+  --bar: oklch(0.3 0.03 250);
+  --bar-foreground: oklch(0.9 0.012 240);
+  --sidebar: oklch(0.095 0.02 262);
+  --shadow-soft: 0 24px 70px -36px oklch(0.04 0.03 264 / 85%);
+  --shadow-card: 0 12px 36px -24px oklch(0.04 0.03 264 / 75%);
+}
+
+/* Modo claro: ativado pela classe .light no <html> (botão no cabeçalho). */
+.light {
+  color-scheme: light;
+  --background: oklch(0.975 0.006 250);
+  --foreground: oklch(0.21 0.035 265);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.21 0.035 265);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.21 0.035 265);
+  --primary: oklch(0.5 0.09 200);
+  --primary-foreground: oklch(0.99 0.003 250);
+  --secondary: oklch(0.94 0.013 255);
+  --secondary-foreground: oklch(0.21 0.035 265);
+  --muted: oklch(0.95 0.01 255);
+  --muted-foreground: oklch(0.5 0.035 260);
+  --accent: oklch(0.55 0.09 198);
+  --accent-foreground: oklch(0.99 0.003 250);
+  --destructive: oklch(0.55 0.2 28);
+  --destructive-foreground: oklch(0.99 0.003 250);
+  --border: oklch(0.89 0.015 258);
+  --input: oklch(0.89 0.015 258);
+  --ring: oklch(0.5 0.09 200);
+  --surface-deep: oklch(0.93 0.016 258);
+  --surface-deep-foreground: oklch(0.21 0.035 265);
+  --bar: oklch(0.9 0.018 245);
+  --bar-foreground: oklch(0.3 0.035 260);
+  --shadow-soft: 0 24px 70px -40px oklch(0.3 0.04 264 / 35%);
+  --shadow-card: 0 12px 36px -26px oklch(0.3 0.04 264 / 30%);
+}
+
+/* Cores do mapa: iguais nos dois modos. */
+:root {
+  --radius: 0.25rem;
+  --map-water: oklch(0.155 0.035 262);
+  --map-water-glow: oklch(0.225 0.06 238);
+  --map-separated: oklch(0.8 0.018 255);
+  --map-executive: oklch(0.54 0.15 2);
+  --map-collective: oklch(0.66 0.15 315);
+  --map-unknown: oklch(0.5 0.035 330);
+  --map-boundary: oklch(0.96 0.008 255);
+  --map-selected-stroke: oklch(0.98 0.01 200);
+  --map-hover: oklch(0.95 0.05 350);
 }
 
 @layer base {
@@ -117,6 +159,12 @@
 }
 .header-cta:hover { background: var(--foreground); color: var(--background); }
 .header-cta svg { width: 14px; }
+.theme-toggle {
+  display: inline-flex; align-items: center; gap: 8px; height: 38px; padding: 0 16px; border: 1px solid var(--border); border-radius: 999px;
+  background: var(--card); color: var(--foreground); font-size: 12px; font-weight: 600; cursor: pointer; transition: background 180ms ease, border-color 180ms ease;
+}
+.theme-toggle:hover { background: var(--secondary); border-color: var(--muted-foreground); }
+.theme-toggle svg { width: 15px; height: 15px; }
 
 .hero {
   max-width: 1580px; margin: 0 auto; padding: 70px 32px 58px; display: grid; grid-template-columns: minmax(0, 1fr) auto;
@@ -181,7 +229,8 @@
 .country-row:hover { background: var(--background); }
 .country-row--selected { background: var(--secondary); }
 .country-row--selected:hover { background: var(--secondary); }
-.country-row__flag { font-size: 22px; line-height: 1; filter: saturate(0.85); }
+.flag { display: block; flex: 0 0 auto; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 4px; background: var(--secondary); box-shadow: 0 0 0 1px color-mix(in oklab, var(--foreground) 14%, transparent); }
+.country-row__flag { width: 30px; }
 .country-row__main { display: flex; flex: 1; min-width: 0; flex-direction: column; gap: 3px; }
 .country-row__main strong, .country-row__main small { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .country-row__main strong { font-size: 11px; font-weight: 600; }
@@ -201,6 +250,8 @@
 .reset-button svg { width: 12px; }
 .map-shell { flex: 1; min-height: 0; display: flex; flex-direction: column; position: relative; }
 .world-map { flex: 1; min-height: 400px; width: 100%; background: var(--map-water); }
+/* O leaflet.css carrega depois e pinta o fundo de cinza; aqui a água volta a ser azul-marinho. */
+.world-map.leaflet-container { background: var(--map-water); }
 .atlas-country-shape { transition: fill-opacity 140ms ease; cursor: pointer; }
 .leaflet-container { font-family: "DM Sans", sans-serif; }
 .leaflet-control-zoom { border: 1px solid var(--border) !important; border-radius: 8px !important; overflow: hidden; box-shadow: var(--shadow-card) !important; }
@@ -237,7 +288,7 @@
 .icon-button:hover { color: var(--foreground); background: var(--secondary); }
 .icon-button svg { width: 13px; }
 .country-panel__heading { display: flex; align-items: center; gap: 15px; padding: 14px 0 21px; }
-.country-panel__flag { font-size: 43px; line-height: 1; filter: saturate(0.85); }
+.country-panel__flag { width: 58px; border-radius: 6px; }
 .country-panel__heading p { margin: 0 0 4px; color: var(--muted-foreground); font-size: 9px; }
 .country-panel__heading h2 { margin: 0; font-family: "Newsreader", Georgia, serif; font-size: 28px; font-weight: 600; line-height: 1.05; }
 .country-panel__leaders { display: flex; flex-direction: column; gap: 11px; }
@@ -252,6 +303,8 @@
 .leader-card__party { display: flex; flex-direction: column; gap: 4px; padding-top: 11px; border-top: 1px solid var(--border); }
 .leader-card__party span { color: var(--muted-foreground); font-size: 7px; letter-spacing: 0.12em; text-transform: uppercase; }
 .leader-card__party strong { font-size: 10px; line-height: 1.45; font-weight: 600; }
+.leader-card__party .leader-card__party--unknown { color: var(--muted-foreground); font-weight: 500; font-style: italic; }
+.leader-card__party small { color: var(--muted-foreground); font-size: 7px; }
 .leader-card__source { display: inline-flex; align-items: center; gap: 4px; margin-top: 11px; color: var(--muted-foreground); font-size: 8px; }
 .leader-card__source:hover { color: var(--primary); }
 .leader-card__source svg { width: 10px; }
@@ -290,7 +343,7 @@
 .timeline-card__date > span { color: var(--accent); font-size: 10px; font-weight: 700; text-transform: uppercase; }
 .timeline-card__date small { grid-column: 1 / -1; margin-top: 3px; color: var(--muted-foreground); font-size: 8px; }
 .timeline-card__country { flex: 1; min-width: 0; display: grid; grid-template-columns: auto 1fr; align-items: center; column-gap: 8px; }
-.timeline-card__country > span { grid-row: 1 / 3; font-size: 24px; }
+.timeline-card__flag { grid-row: 1 / 3; width: 30px; }
 .timeline-card__country strong { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 11px; font-weight: 600; }
 .timeline-card__country small { color: var(--muted-foreground); font-size: 8px; }
 .timeline-card > svg { width: 14px; color: var(--muted-foreground); transition: transform 180ms ease; }
@@ -317,6 +370,139 @@
 .site-footer p { margin: 0 auto; color: var(--muted-foreground); font-size: 9px; }
 .site-footer > a { display: flex; align-items: center; gap: 5px; color: var(--muted-foreground); font-size: 9px; }
 .site-footer > a svg { width: 11px; }
+
+/* ── Mescla com o visual de painel de inteligência: menu lateral, faixas de seção,
+   abas de região, blocos com ícones e cantos retos. As cores do mapa não mudam. ── */
+.side-nav {
+  position: fixed; inset: 0 auto 0 0; z-index: 60; width: 232px; display: flex; flex-direction: column; gap: 30px;
+  padding: 26px 14px 22px; background: var(--sidebar); color: var(--foreground); border-right: 1px solid var(--border);
+}
+.side-nav__brand { display: flex; flex-direction: column; gap: 10px; padding: 0 10px; }
+.side-nav__logo { display: flex; align-items: center; gap: 9px; }
+.side-nav__logo svg { width: 22px; height: 22px; color: var(--primary); stroke-width: 1.6; }
+.side-nav__logo strong { font-size: 17px; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; }
+.side-nav__brand small {
+  padding-top: 10px; border-top: 1px solid var(--border); width: 64%; color: var(--muted-foreground);
+  font-size: 10px; letter-spacing: 0.22em; text-transform: uppercase;
+}
+.side-nav__links { display: flex; flex-direction: column; gap: 2px; }
+.side-nav__links a, .side-nav__links button {
+  display: flex; align-items: center; gap: 12px; width: 100%; padding: 11px 10px; border: 0; border-left: 2px solid transparent;
+  border-radius: 0 3px 3px 0; background: transparent; color: var(--foreground); font-size: 13px; font-weight: 600; text-align: left;
+  transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+.side-nav__links svg { width: 17px; height: 17px; flex: 0 0 auto; }
+.side-nav__links a:hover, .side-nav__links button:hover { background: var(--muted); border-left-color: var(--primary); color: var(--primary); }
+.side-nav__footer { margin-top: auto; display: flex; flex-direction: column; gap: 14px; padding: 18px 10px 0; border-top: 1px solid var(--border); }
+.side-nav__footer p { display: flex; align-items: center; gap: 9px; margin: 0; color: var(--muted-foreground); font-size: 10px; }
+.theme-toggle--side { justify-content: center; width: 100%; }
+
+@media (min-width: 1001px) {
+  .app-shell { padding-left: 232px; }
+  .site-header { display: none; }
+  html { scroll-padding-top: 1.5rem; }
+}
+@media (max-width: 1000px) {
+  .side-nav { display: none; }
+}
+
+/* Faixa de título de seção (cinza-ardósia, caixa alta). */
+.panel-bar {
+  display: flex; align-items: center; gap: 8px; margin: 0; padding: 9px 16px; background: var(--bar); color: var(--bar-foreground);
+  font-family: "DM Sans", sans-serif; font-size: 10px; font-weight: 700; letter-spacing: 0.14em; text-transform: uppercase;
+}
+.panel-bar svg { width: 13px; height: 13px; color: var(--primary); }
+.country-panel .panel-bar { max-width: none; font-family: "DM Sans", sans-serif; font-size: 10px; font-weight: 700; line-height: 1.4; }
+
+/* Hero mais compacto, para o painel aparecer logo. */
+.hero { grid-template-columns: 1fr; padding: 46px 32px 32px; }
+.hero h1 { font-size: clamp(42px, 4.4vw, 64px); }
+.hero__description { margin: 20px 0 16px; }
+
+/* Cantos retos e títulos em caixa alta nas áreas de painel. */
+.atlas-workspace { border-radius: 4px; }
+.search-panel__header h2 { font-family: "DM Sans", sans-serif; font-size: 17px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.search-field, .select-field, .election-filter, .reset-button, .header-cta, .theme-toggle, .icon-button { border-radius: 3px; }
+.country-row { border-radius: 2px; }
+.country-row--selected { box-shadow: inset 2px 0 0 var(--primary); }
+.map-panel__topbar { padding: 14px 20px; }
+.map-panel__topbar h2 { font-family: "DM Sans", sans-serif; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.country-panel__heading h2 { font-family: "DM Sans", sans-serif; font-size: 24px; font-weight: 700; }
+.leader-card, .election-card, .leader-missing { border-radius: 3px; }
+.leader-card__identity h3 { font-family: "DM Sans", sans-serif; font-size: 15px; font-weight: 700; }
+.election-card__date { font-family: "DM Sans", sans-serif; font-size: 20px; font-weight: 700; }
+.election-timeline { border-radius: 4px; }
+.timeline-card__date strong { font-family: "DM Sans", sans-serif; font-weight: 700; font-size: 26px; }
+
+/* Abas de região abaixo do mapa. */
+.region-tabs { flex: 0 0 auto; display: flex; align-items: stretch; overflow-x: auto; background: var(--card); border-top: 1px solid var(--border); scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+.region-tabs__title {
+  display: flex; align-items: center; padding: 0 14px; background: var(--background); color: var(--foreground);
+  font-size: 9px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; white-space: nowrap;
+}
+.region-tabs button {
+  flex: 1 0 auto; padding: 11px 10px; border: 0; border-left: 1px solid var(--border); background: transparent; color: var(--muted-foreground);
+  font-size: 9px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; white-space: nowrap; transition: color 150ms ease, background 150ms ease;
+}
+.region-tabs button:hover { color: var(--foreground); background: var(--muted); }
+.region-tabs button.is-active { color: var(--primary); box-shadow: inset 0 -2px 0 var(--primary); }
+
+/* Faixa "Panorama": blocos com ícone, número e rótulo. */
+.theme-tiles { margin-top: 14px; overflow: hidden; background: var(--card); border: 1px solid var(--border); border-radius: 4px; }
+.theme-tiles__grid { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.theme-tiles__grid > div, .theme-tiles__grid > button {
+  display: flex; flex-direction: column; align-items: center; gap: 8px; padding: 22px 12px 20px; border: 0; border-left: 1px solid var(--border);
+  background: transparent; color: var(--foreground); text-align: center;
+}
+.theme-tiles__grid > :first-child { border-left: 0; }
+.theme-tiles__grid svg { width: 30px; height: 30px; stroke-width: 1.4; }
+.theme-tiles__grid strong { font-size: 22px; font-weight: 700; line-height: 1; }
+.theme-tiles__grid span { color: var(--muted-foreground); font-size: 9px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.theme-tiles__grid > button { transition: background 150ms ease; }
+.theme-tiles__grid > button:hover { background: var(--muted); }
+.theme-tiles__grid > button.is-active { box-shadow: inset 0 -2px 0 var(--primary); }
+.theme-tiles__grid > button.is-active svg, .theme-tiles__grid > button.is-active span { color: var(--primary); }
+
+/* Painel direito sem país escolhido: lista de eleições e contadores. */
+.country-panel.country-panel--empty { display: block; padding: 0; text-align: left; }
+.country-panel__intro { display: flex; align-items: center; gap: 8px; margin: 0; padding: 15px 16px; font-size: 12px; }
+.country-panel__intro svg { width: 14px; height: 14px; color: var(--primary); flex: 0 0 auto; }
+.report-list, .profile-list { margin: 0; padding: 0; list-style: none; }
+.report-list button {
+  display: flex; flex-direction: column; gap: 6px; width: 100%; padding: 14px 16px; border: 0;
+  border-bottom: 1px solid color-mix(in oklab, var(--border) 60%, transparent); background: transparent; color: var(--foreground); text-align: left;
+}
+.report-list button:hover { background: var(--muted); }
+.report-list__kicker { display: flex; flex-wrap: wrap; gap: 4px 10px; color: var(--primary); font-size: 9px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+.report-list__kicker time { color: var(--muted-foreground); letter-spacing: 0.04em; }
+.report-list strong { display: flex; align-items: center; gap: 8px; font-size: 13px; font-weight: 700; }
+.report-list__flag { width: 20px; }
+.profile-list { padding: 6px 16px 16px; }
+.profile-list li { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 8px 0; font-size: 12px; font-weight: 600; }
+.profile-list li > span { display: inline-flex; align-items: center; gap: 8px; }
+.profile-list b {
+  min-width: 34px; padding: 2px 6px; border-radius: 2px; background: var(--foreground); color: var(--background);
+  font-size: 10px; text-align: center;
+}
+
+@media (max-width: 1000px) {
+  .theme-tiles__grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .theme-tiles__grid > :nth-child(4) { border-left: 0; }
+  .theme-tiles__grid > :nth-child(n + 4) { border-top: 1px solid var(--border); }
+}
+@media (max-width: 720px) {
+  .hero { padding: 38px 20px 28px; }
+  .atlas-section .atlas-workspace { border-radius: 4px; }
+  .map-panel .map-panel__topbar h2 { font-size: 13px; }
+  .region-tabs { overflow-x: auto; scrollbar-width: none; }
+  .region-tabs button { flex: 0 0 auto; padding: 12px 12px; }
+  .theme-tiles__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .theme-tiles__grid > :nth-child(n) { border-left: 0; border-top: 1px solid var(--border); }
+  .theme-tiles__grid > :nth-child(even) { border-left: 1px solid var(--border); }
+  .theme-tiles__grid > :first-child { border-top: 0; }
+  .theme-tiles__grid > :nth-child(2) { border-top: 0; }
+  .theme-tiles__grid > :last-child { grid-column: 1 / -1; border-left: 0; }
+}
 
 @media (min-width: 1500px) {
   .atlas-workspace { grid-template-columns: 310px minmax(500px, 1fr) 374px; }
@@ -355,6 +541,8 @@
   .brand strong { font-size: 19px; }
   .brand small { display: none; }
   .header-cta { padding: 8px 11px; font-size: 10px; }
+  .header-inner { gap: 12px; }
+  .theme-toggle { height: 34px; padding: 0 11px; font-size: 10px; }
   .hero { padding: 46px 20px 42px; }
   .hero h1 { font-size: clamp(48px, 14vw, 68px); }
   .hero__description { font-size: 14px; }
@@ -397,7 +585,164 @@
   .site-footer p { order: 3; width: 100%; }
 }
 
+@media (max-width: 480px) {
+  .theme-toggle__label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
+
+/* Data de revisão da ficha na fonte de líderes. */
+.country-panel__freshness { display: flex; align-items: flex-start; gap: 6px; margin: -8px 0 14px; color: var(--muted-foreground); font-size: 9px; line-height: 1.5; }
+.country-panel__freshness svg { width: 12px; height: 12px; flex: 0 0 auto; margin-top: 1px; }
+.country-panel__freshness--stale { color: var(--map-collective); }
+p.country-panel__country-source { margin-bottom: 0; }
+
+/* Sistema de governo, logo abaixo da bandeira e do nome do país. */
+.government-type {
+  display: flex; flex-direction: column; gap: 5px; margin: -6px 0 16px; padding: 11px 13px;
+  background: var(--muted); border-left: 2px solid var(--primary); border-radius: 0 3px 3px 0;
+}
+.government-type h3 {
+  display: flex; align-items: center; gap: 6px; margin: 0; color: var(--primary);
+  font-size: 8px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase;
+}
+.government-type h3 svg { width: 12px; height: 12px; }
+.government-type strong { font-size: 13px; font-weight: 700; line-height: 1.35; }
+.government-type small { overflow: hidden; color: var(--muted-foreground); font-size: 8px; line-height: 1.45; text-overflow: ellipsis; white-space: nowrap; }
+.government-type .government-type__unknown { color: var(--muted-foreground); font-weight: 500; font-style: italic; }
+@media (max-width: 1279px) { .government-type, .country-panel__freshness { grid-column: 1 / -1; } }
+.country-panel__freshness a { color: var(--primary); text-decoration: underline; text-underline-offset: 2px; }
+.country-panel__freshness svg { color: var(--primary); }
+.country-panel__freshness--stale svg { color: inherit; }
+
+/* ── Calendário eleitoral ── */
+.election-calendar { overflow: hidden; background: var(--card); border: 1px solid var(--border); border-radius: 4px; }
+.election-calendar__toolbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 20px; padding: 14px 18px; background: var(--bar); color: var(--bar-foreground); }
+.election-calendar__nav { display: flex; align-items: center; gap: 10px; }
+.election-calendar__nav h3 { min-width: 190px; margin: 0; text-align: center; font-size: 15px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.election-calendar__nav button, .election-calendar__reset {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px; height: 32px; padding: 0 9px; border: 1px solid var(--border); border-radius: 3px;
+  background: var(--card); color: var(--foreground); font-size: 10px; font-weight: 600; transition: border-color 150ms ease, color 150ms ease;
+}
+.election-calendar__nav button { width: 32px; padding: 0; }
+.election-calendar__nav button svg { width: 16px; height: 16px; }
+.election-calendar__reset svg { width: 12px; height: 12px; }
+.election-calendar__nav button:hover:not(:disabled), .election-calendar__reset:hover:not(:disabled) { border-color: var(--primary); color: var(--primary); }
+.election-calendar button:disabled { opacity: 0.4; cursor: default; }
+.election-calendar__pickers { display: flex; align-items: center; gap: 8px; }
+.election-calendar__pickers select {
+  height: 32px; padding: 0 10px; border: 1px solid var(--border); border-radius: 3px; background: var(--card); color: var(--foreground);
+  font-size: 11px; font-weight: 600; text-transform: capitalize; cursor: pointer;
+}
+
+.election-calendar__months { display: flex; overflow-x: auto; border-bottom: 1px solid var(--border); scrollbar-width: thin; scrollbar-color: var(--border) transparent; }
+.election-calendar__months > span {
+  display: flex; flex-direction: column; justify-content: center; gap: 2px; padding: 0 16px; background: var(--background);
+  font-size: 13px; font-weight: 700; white-space: nowrap;
+}
+.election-calendar__months > span small { color: var(--muted-foreground); font-size: 8px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; }
+.election-calendar__months button {
+  flex: 1 0 64px; display: flex; flex-direction: column; align-items: center; gap: 5px; padding: 10px 6px; border: 0; border-left: 1px solid var(--border);
+  background: transparent; color: var(--muted-foreground); font-size: 9px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; transition: background 150ms ease, color 150ms ease;
+}
+.election-calendar__months button:hover { background: var(--muted); color: var(--foreground); }
+.election-calendar__months button.is-active { color: var(--primary); box-shadow: inset 0 -2px 0 var(--primary); }
+.election-calendar__months b {
+  min-width: 22px; padding: 1px 5px; border-radius: 2px; background: var(--foreground); color: var(--background); font-size: 10px; letter-spacing: 0;
+}
+.election-calendar__months b.is-empty { background: transparent; color: var(--muted-foreground); opacity: 0.6; }
+
+.election-calendar__body { display: grid; grid-template-columns: minmax(0, 1fr) 300px; }
+.election-calendar__grid { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.election-calendar__weekday {
+  padding: 9px 8px; border-bottom: 1px solid var(--border); color: var(--muted-foreground);
+  font-size: 9px; font-weight: 700; letter-spacing: 0.12em; text-align: right; text-transform: uppercase;
+}
+.election-calendar__day {
+  min-height: 92px; display: flex; flex-direction: column; gap: 4px; padding: 7px; min-width: 0;
+  border-right: 1px solid color-mix(in oklab, var(--border) 60%, transparent); border-bottom: 1px solid color-mix(in oklab, var(--border) 60%, transparent);
+}
+.election-calendar__day:nth-child(7n) { border-right: 0; }
+.election-calendar__day.is-blank { background: color-mix(in oklab, var(--background) 55%, transparent); }
+.election-calendar__day.has-election { background: color-mix(in oklab, var(--primary) 7%, transparent); }
+.election-calendar__number { align-self: flex-end; color: var(--muted-foreground); font-size: 11px; font-weight: 600; }
+.election-calendar__day.has-election .election-calendar__number { color: var(--foreground); font-weight: 700; }
+.election-calendar__day.is-today .election-calendar__number {
+  min-width: 22px; padding: 2px 5px; border-radius: 2px; background: var(--primary); color: var(--primary-foreground); text-align: center;
+}
+.election-chip {
+  display: flex; align-items: center; gap: 5px; width: 100%; min-width: 0; padding: 4px 5px; border: 1px solid color-mix(in oklab, var(--primary) 55%, transparent);
+  border-radius: 2px; background: var(--card); color: var(--foreground); font-size: 9px; font-weight: 600; text-align: left; transition: border-color 150ms ease, background 150ms ease;
+}
+.election-chip:hover { border-color: var(--primary); background: var(--muted); }
+.election-chip.is-tentative { border-style: dashed; border-color: var(--muted-foreground); }
+.election-chip span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.election-chip__flag { width: 16px; }
+.election-chip__more { color: var(--primary); font-size: 9px; font-weight: 700; }
+
+.election-calendar__list { min-width: 0; border-left: 1px solid var(--border); background: var(--background); }
+.election-calendar__list h4 { margin: 0; padding: 12px 16px; border-bottom: 1px solid var(--border); font-size: 10px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; }
+.election-calendar__list p { margin: 0; padding: 14px 16px; color: var(--muted-foreground); font-size: 11px; line-height: 1.6; }
+.election-calendar__list ul { margin: 0; padding: 0; list-style: none; }
+.election-calendar__list button {
+  display: flex; align-items: center; gap: 10px; width: 100%; padding: 11px 16px; border: 0; border-bottom: 1px solid color-mix(in oklab, var(--border) 60%, transparent);
+  background: transparent; color: var(--foreground); text-align: left;
+}
+.election-calendar__list button:hover { background: var(--muted); }
+.election-calendar__list button > svg { width: 13px; margin-left: auto; color: var(--muted-foreground); }
+.election-calendar__list-date { display: flex; flex-direction: column; align-items: center; width: 54px; flex: 0 0 auto; }
+.election-calendar__list-date strong { font-size: 20px; line-height: 1; }
+.election-calendar__list-date small { margin-top: 3px; color: var(--muted-foreground); font-size: 8px; text-transform: uppercase; letter-spacing: 0.06em; }
+.election-calendar__list-flag { width: 26px; }
+.election-calendar__list-text { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.election-calendar__list-text strong { overflow: hidden; font-size: 12px; text-overflow: ellipsis; white-space: nowrap; }
+.election-calendar__list-text small { color: var(--muted-foreground); font-size: 9px; }
+
+@media (max-width: 1000px) {
+  .election-calendar__body { grid-template-columns: 1fr; }
+  .election-calendar__list { border-left: 0; border-top: 1px solid var(--border); }
+}
+@media (max-width: 720px) {
+  .election-calendar__toolbar { padding: 12px; }
+  .election-calendar__nav { width: 100%; justify-content: space-between; }
+  .election-calendar__nav h3 { min-width: 0; font-size: 13px; }
+  .election-calendar__pickers { width: 100%; }
+  .election-calendar__pickers label { flex: 1; }
+  .election-calendar__pickers select { width: 100%; }
+  .election-calendar__day { min-height: 46px; padding: 4px; }
+  .election-calendar__weekday { padding: 7px 4px; font-size: 8px; letter-spacing: 0.04em; text-align: center; }
+  .election-calendar__number { align-self: center; font-size: 10px; }
+  /* No celular a grade mostra só a bandeira; os detalhes ficam na lista abaixo. */
+  .election-chip { justify-content: center; padding: 2px; }
+  .election-chip span { display: none; }
+}
+
+/* Círculo que destaca países pequenos demais para aparecer no mapa (ilhas, microestados). */
+.atlas-small-marker { animation: small-marker-pulse 1.6s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+@keyframes small-marker-pulse { 50% { stroke-opacity: 0.35; fill-opacity: 0.08; } }
+
+/* Oceano com degradê e brilho no país sob o mouse. */
+.world-map.leaflet-container {
+  background:
+    radial-gradient(ellipse 75% 65% at 50% 42%, var(--map-water-glow), transparent 75%),
+    var(--map-water);
+}
+.atlas-country-shape { transition: fill-opacity 0.18s ease, filter 0.18s ease; }
+.atlas-country-shape:hover { filter: drop-shadow(0 0 6px oklch(0.85 0.12 350 / 0.6)) brightness(1.08); }
+
+/* Fontes do país: site oficial (principal), base de dados e imprensa (secundárias). */
+.source-list { margin-top: 18px; padding: 14px 16px; border: 1px solid var(--border); border-radius: var(--radius); background: color-mix(in oklab, var(--card) 70%, transparent); display: grid; gap: 12px; }
+.source-list h3 { margin: 0; font-size: 10px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--primary); font-weight: 700; }
+.source-list__group { display: grid; gap: 5px; }
+.source-list__label { font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted-foreground); }
+.source-list ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 14px; }
+.source-list a { display: inline-flex; align-items: center; gap: 4px; font-size: 12.5px; color: var(--foreground); text-decoration: underline; text-decoration-color: color-mix(in oklab, var(--primary) 45%, transparent); text-underline-offset: 3px; }
+.source-list a:hover { color: var(--primary); }
+.source-list a svg { width: 12px; height: 12px; flex: none; }
+.source-list__status { margin: 0; font-size: 11.5px; line-height: 1.45; color: var(--muted-foreground); }
+.source-list__status--ok { display: flex; gap: 6px; align-items: flex-start; color: var(--primary); }
+.source-list__status--ok svg { width: 14px; height: 14px; flex: none; margin-top: 1px; }
+@media (max-width: 1279px) { .source-list { grid-column: 1 / -1; } }

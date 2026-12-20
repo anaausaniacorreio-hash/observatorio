@@ -12,6 +12,7 @@ import { useEffect, type ReactNode } from "react";
 
 import appCss from "../styles.css?url";
 import { reportLovableError } from "../lib/lovable-error-reporting";
+import { themeInitScript } from "../components/atlas/ThemeToggle";
 
 function NotFoundComponent() {
   return (
@@ -78,14 +79,14 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Atlas do Poder" },
+      { title: "Observatório" },
       { name: "description", content: "Mapa interativo de líderes, partidos políticos e eleições nacionais." },
-      { name: "author", content: "Atlas do Poder" },
-      { property: "og:title", content: "Atlas do Poder" },
+      { name: "author", content: "Observatório" },
+      { property: "og:title", content: "Observatório" },
       { property: "og:description", content: "Mapa interativo de líderes, partidos políticos e eleições nacionais." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "theme-color", content: "#121d19" },
+      { name: "theme-color", content: "#070d1b" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
@@ -103,8 +104,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
 
 function RootShell({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="pt-BR" suppressHydrationWarning>
       <head>
+        <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <HeadContent />
       </head>
       <body>

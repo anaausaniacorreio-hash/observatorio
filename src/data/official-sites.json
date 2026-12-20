@@ -1,0 +1,686 @@
+{
+  "AFG": [
+    "https://alemarahenglish.af/"
+  ],
+  "AGO": [
+    "https://governo.gov.ao/"
+  ],
+  "ALB": [
+    "https://kryeministria.al/en/",
+    "https://president.al/"
+  ],
+  "AND": [
+    "https://www.govern.ad/ca/inici"
+  ],
+  "ARE": [
+    "https://u.ae/en",
+    "https://www.uaecabinet.ae/en"
+  ],
+  "ARG": [
+    "https://www.casarosada.gob.ar/",
+    "https://www.argentina.gob.ar/"
+  ],
+  "ARM": [
+    "https://www.president.am/en/",
+    "https://www.primeminister.am/en/"
+  ],
+  "ATG": [
+    "https://ab.gov.ag/"
+  ],
+  "AUS": [
+    "https://www.pm.gov.au/",
+    "https://www.australia.gov.au/"
+  ],
+  "AUT": [
+    "https://www.bundespraesident.at/",
+    "https://www.bundeskanzleramt.gv.at/"
+  ],
+  "AZE": [
+    "https://president.az/en"
+  ],
+  "BDI": [
+    "https://presidence.gov.bi/",
+    "https://www.burundi.gov.bi/"
+  ],
+  "BEL": [
+    "https://www.premier.be/en",
+    "https://www.belgium.be/en"
+  ],
+  "BEN": [
+    "https://presidence.bj/",
+    "https://www.gouv.bj/"
+  ],
+  "BFA": [
+    "https://www.presidencedufaso.bf/",
+    "https://www.gouvernement.gov.bf/"
+  ],
+  "BGD": [
+    "https://bangladesh.gov.bd/",
+    "https://pmo.gov.bd/"
+  ],
+  "BGR": [
+    "https://www.president.bg/",
+    "https://www.gov.bg/en"
+  ],
+  "BHR": [
+    "https://www.bna.bh/en/",
+    "https://www.bahrain.bh/wps/portal/ar/BNP/HomeNationalPortal/!ut/p/z1/04_Sj9CPykssy0xPLMnMz0vMAfIjo8ziDT1NDTwsnA0MLEND3QzMLNzdTEzMLILMTc31wwkpiAJKG-AAjgZA_VFgJXATDENCDQwCwzwdg_zdXAwNTAyhCvCYEZxYpF-QG2GQZeKoCAAUhPWm/dz/d5/L3dHQSEvUUt3RS9nQSEh/"
+  ],
+  "BHS": [
+    "https://www.bahamas.gov.bs/",
+    "https://opm.gov.bs/"
+  ],
+  "BIH": [
+    "https://www.predsjednistvobih.ba/",
+    "https://www.vijeceministara.gov.ba/"
+  ],
+  "BLR": [
+    "https://president.gov.by/en",
+    "https://www.government.by/en/"
+  ],
+  "BLZ": [
+    "https://www.pressoffice.gov.bz/",
+    "https://www.belize.gov.bz/"
+  ],
+  "BOL": [
+    "https://www.presidencia.gob.bo/"
+  ],
+  "BRA": [
+    "https://www.gov.br/planalto/pt-br"
+  ],
+  "BRB": [
+    "https://www.gov.bb/",
+    "https://pmo.gov.bb/"
+  ],
+  "BRN": [
+    "https://www.pmo.gov.bn/",
+    "https://www.gov.bn/"
+  ],
+  "BTN": [
+    "https://www.cabinet.gov.bt/",
+    "https://www.gov.bt/"
+  ],
+  "CAF": [
+    "https://www.gouv.cf/"
+  ],
+  "CAN": [
+    "https://www.pm.gc.ca/en",
+    "https://www.canada.ca/en.html"
+  ],
+  "CHE": [
+    "https://www.admin.ch/en",
+    "https://www.admin.ch/en/members-federal-council"
+  ],
+  "CHL": [
+    "https://www.gob.cl/",
+    "https://prensa.presidencia.cl/"
+  ],
+  "CHN": [
+    "https://english.www.gov.cn/",
+    "https://www.gov.cn/"
+  ],
+  "CIV": [
+    "https://www.presidence.ci/",
+    "https://www.gouv.ci/"
+  ],
+  "CMR": [
+    "https://www.prc.cm/en",
+    "https://www.spm.gov.cm/"
+  ],
+  "COD": [
+    "https://www.presidence.cd/",
+    "https://www.primature.gouv.cd/"
+  ],
+  "COG": [
+    "https://www.presidence.cg/",
+    "https://www.gouvernement.cg/"
+  ],
+  "COL": [
+    "https://petro.presidencia.gov.co/",
+    "https://www.presidencia.gov.co/"
+  ],
+  "COM": [
+    "https://beit-salam.km/"
+  ],
+  "CPV": [
+    "https://www.governo.cv/",
+    "https://www.presidencia.cv/"
+  ],
+  "CRI": [
+    "https://www.presidencia.go.cr/"
+  ],
+  "CYP": [
+    "https://www.presidency.gov.cy/",
+    "https://www.pio.gov.cy/en/"
+  ],
+  "CZE": [
+    "https://www.hrad.cz/en",
+    "https://vlada.gov.cz/en/"
+  ],
+  "DEU": [
+    "https://www.bundesregierung.de/breg-de",
+    "https://www.bundespraesident.de/DE/startseite/startseite_node.html"
+  ],
+  "DJI": [
+    "https://www.presidence.dj/"
+  ],
+  "DMA": [
+    "https://dominica.gov.dm/",
+    "https://opm.gov.dm/"
+  ],
+  "DNK": [
+    "https://www.stm.dk/",
+    "https://www.kongehuset.dk/"
+  ],
+  "DOM": [
+    "https://presidencia.gob.do/"
+  ],
+  "DZA": [
+    "https://www.el-mouradia.dz/"
+  ],
+  "ECU": [
+    "https://www.presidencia.gob.ec/",
+    "https://www.comunicacion.gob.ec/"
+  ],
+  "EGY": [
+    "https://www.presidency.eg/en/",
+    "https://www.cabinet.gov.eg/"
+  ],
+  "ERI": [
+    "https://shabait.com/"
+  ],
+  "ESP": [
+    "https://www.lamoncloa.gob.es/",
+    "https://www.casareal.es/"
+  ],
+  "EST": [
+    "https://www.president.ee/en",
+    "https://valitsus.ee/en"
+  ],
+  "ETH": [
+    "https://www.pmo.gov.et/",
+    "https://www.ethiopia.gov.et/"
+  ],
+  "FIN": [
+    "https://www.presidentti.fi/en/home/",
+    "https://valtioneuvosto.fi/en/"
+  ],
+  "FJI": [
+    "https://www.fiji.gov.fj/"
+  ],
+  "FRA": [
+    "https://www.elysee.fr/",
+    "https://www.info.gouv.fr/"
+  ],
+  "FSM": [
+    "https://gov.fm/"
+  ],
+  "GAB": [
+    "https://www.gouvernement.ga/"
+  ],
+  "GBR": [
+    "https://www.gov.uk/government/organisations/prime-ministers-office-no-10",
+    "https://www.royal.uk/"
+  ],
+  "GEO": [
+    "https://www.gov.ge/en"
+  ],
+  "GHA": [
+    "https://presidency.gov.gh/",
+    "https://www.ghana.gov.gh/"
+  ],
+  "GIN": [
+    "https://presidence.gov.gn/",
+    "https://www.gouvernement.gov.gn/"
+  ],
+  "GMB": [
+    "https://www.statehouse.gm/",
+    "https://www.op.gov.gm/"
+  ],
+  "GNB": [
+    "https://www.presidencia.gw/"
+  ],
+  "GNQ": [
+    "https://www.guineaecuatorialpress.com/"
+  ],
+  "GRC": [
+    "https://www.presidency.gr/en/",
+    "https://www.primeminister.gr/en/"
+  ],
+  "GRD": [
+    "https://www.gov.gd/"
+  ],
+  "GTM": [
+    "https://prensa.gob.gt/",
+    "https://www.guatemala.gob.gt/"
+  ],
+  "GUY": [
+    "https://op.gov.gy/",
+    "https://dpi.gov.gy/"
+  ],
+  "HND": [
+    "https://www.presidencia.gob.hn/"
+  ],
+  "HRV": [
+    "https://www.predsjednik.hr/",
+    "https://vlada.gov.hr/en"
+  ],
+  "HTI": [
+    "https://www.primature.gouv.ht/"
+  ],
+  "HUN": [
+    "https://www.sandorpalota.hu/",
+    "https://kormany.hu/"
+  ],
+  "IDN": [
+    "https://www.presidenri.go.id/",
+    "https://setkab.go.id/en/",
+    "https://indonesia.go.id/"
+  ],
+  "IND": [
+    "https://www.pmindia.gov.in/en/",
+    "https://presidentofindia.nic.in/",
+    "https://www.india.gov.in/"
+  ],
+  "IRL": [
+    "https://www.gov.ie/en/organisation/department-of-the-taoiseach/",
+    "https://president.ie/en"
+  ],
+  "IRN": [
+    "https://www.president.ir/en",
+    "https://www.leader.ir/en"
+  ],
+  "IRQ": [
+    "https://pmo.iq/"
+  ],
+  "ISL": [
+    "https://www.forseti.is/en",
+    "https://www.government.is/"
+  ],
+  "ISR": [
+    "https://www.gov.il/en/departments/prime_ministers_office/govil-landing-page"
+  ],
+  "ITA": [
+    "https://www.quirinale.it/",
+    "https://www.governo.it/it"
+  ],
+  "JAM": [
+    "https://opm.gov.jm/",
+    "https://jis.gov.jm/"
+  ],
+  "JOR": [
+    "https://rhc.jo/en",
+    "https://www.pm.gov.jo/"
+  ],
+  "JPN": [
+    "https://japan.kantei.go.jp/"
+  ],
+  "KAZ": [
+    "https://www.akorda.kz/en",
+    "https://primeminister.kz/en"
+  ],
+  "KEN": [
+    "https://www.president.go.ke/"
+  ],
+  "KGZ": [
+    "https://president.kg/en"
+  ],
+  "KHM": [
+    "https://pressocm.gov.kh/en",
+    "https://www.cambodia.gov.kh/"
+  ],
+  "KIR": [
+    "https://www.president.gov.ki/"
+  ],
+  "KNA": [
+    "https://www.gov.kn/",
+    "https://www.sknis.gov.kn/"
+  ],
+  "KOR": [
+    "https://www.president.go.kr/"
+  ],
+  "KWT": [
+    "https://www.da.gov.kw/ar/"
+  ],
+  "LAO": [
+    "https://kpl.gov.la/En/"
+  ],
+  "LBN": [
+    "https://www.presidency.gov.lb/"
+  ],
+  "LBR": [
+    "https://emansion.gov.lr/"
+  ],
+  "LBY": [
+    "https://pm.gov.ly/",
+    "https://lana.gov.ly/"
+  ],
+  "LCA": [
+    "https://www.govt.lc/"
+  ],
+  "LIE": [
+    "https://www.regierung.li/",
+    "https://www.fuerstenhaus.li/en/"
+  ],
+  "LKA": [
+    "https://www.presidentsoffice.gov.lk/"
+  ],
+  "LSO": [
+    "https://www.gov.ls/"
+  ],
+  "LTU": [
+    "https://www.lrp.lt/en",
+    "https://lrv.lt/en/"
+  ],
+  "LUX": [
+    "https://gouvernement.lu/en.html",
+    "https://www.monarchie.lu/"
+  ],
+  "LVA": [
+    "https://www.president.lv/en",
+    "https://www.mk.gov.lv/en"
+  ],
+  "MAR": [
+    "https://www.maroc.ma/en",
+    "https://www.cg.gov.ma/ar"
+  ],
+  "MCO": [
+    "https://www.gouv.mc/",
+    "https://www.palais.mc/"
+  ],
+  "MDA": [
+    "https://presedinte.md/eng",
+    "https://gov.md/en"
+  ],
+  "MDG": [
+    "https://www.presidence.gov.mg/",
+    "https://www.primature.gov.mg/"
+  ],
+  "MDV": [
+    "https://presidency.gov.mv/"
+  ],
+  "MEX": [
+    "https://www.gob.mx/presidencia"
+  ],
+  "MHL": [
+    "https://rmigovernment.org/"
+  ],
+  "MKD": [
+    "https://pretsedatel.mk/",
+    "https://vlada.mk/?ln=en-gb"
+  ],
+  "MLI": [
+    "https://koulouba.ml/"
+  ],
+  "MLT": [
+    "https://president.gov.mt/",
+    "https://www.gov.mt/"
+  ],
+  "MMR": [
+    "https://www.moi.gov.mm/"
+  ],
+  "MNE": [
+    "https://www.predsjednik.me/",
+    "https://www.gov.me/en"
+  ],
+  "MNG": [
+    "https://president.mn/en/"
+  ],
+  "MOZ": [
+    "https://www.presidencia.gov.mz/",
+    "https://www.portaldogoverno.gov.mz/"
+  ],
+  "MRT": [
+    "https://www.presidence.mr/",
+    "https://www.primature.gov.mr/"
+  ],
+  "MUS": [
+    "https://pmo.govmu.org/SitePages/Index.aspx"
+  ],
+  "MWI": [
+    "https://www.statehouse.mw/",
+    "https://www.malawi.gov.mw/"
+  ],
+  "MYS": [
+    "https://www.pmo.gov.my/ms/"
+  ],
+  "NAM": [
+    "https://op.gov.na/"
+  ],
+  "NER": [
+    "https://www.presidence.ne/",
+    "https://www.gouv.ne/"
+  ],
+  "NGA": [
+    "https://statehouse.gov.ng/"
+  ],
+  "NLD": [
+    "https://www.government.nl/",
+    "https://www.royal-house.nl/"
+  ],
+  "NOR": [
+    "https://www.regjeringen.no/en/",
+    "https://www.kongehuset.no/"
+  ],
+  "NPL": [
+    "https://www.opmcm.gov.np/",
+    "https://presidentofnepal.gov.np/"
+  ],
+  "NZL": [
+    "https://www.beehive.govt.nz/",
+    "https://www.dpmc.govt.nz/"
+  ],
+  "OMN": [
+    "https://omannews.gov.om/",
+    "https://www.oman.om/"
+  ],
+  "PAK": [
+    "https://www.pmo.gov.pk/",
+    "https://president.gov.pk/"
+  ],
+  "PAN": [
+    "https://www.presidencia.gob.pa/"
+  ],
+  "PER": [
+    "https://www.gob.pe/presidencia",
+    "https://www.gob.pe/pcm"
+  ],
+  "PHL": [
+    "https://pco.gov.ph/",
+    "https://www.officialgazette.gov.ph/",
+    "https://op-proper.gov.ph/"
+  ],
+  "PLW": [
+    "https://www.palaugov.pw/"
+  ],
+  "POL": [
+    "https://www.prezydent.pl/en",
+    "https://www.gov.pl/web/premier"
+  ],
+  "PRK": [
+    "http://www.naenara.com.kp/en/"
+  ],
+  "PRT": [
+    "https://www.presidencia.pt/",
+    "https://www.portugal.gov.pt/"
+  ],
+  "PRY": [
+    "https://www.presidencia.gov.py/",
+    "https://www.mitic.gov.py/"
+  ],
+  "PSE": [
+    "https://www.president.ps/",
+    "https://www.palestinecabinet.gov.ps/"
+  ],
+  "QAT": [
+    "https://www.diwan.gov.qa/"
+  ],
+  "ROU": [
+    "https://www.presidency.ro/en",
+    "https://gov.ro/en"
+  ],
+  "RUS": [
+    "http://en.kremlin.ru/",
+    "http://government.ru/en/"
+  ],
+  "RWA": [
+    "https://www.gov.rw/"
+  ],
+  "SAU": [
+    "https://www.spa.gov.sa/",
+    "https://www.my.gov.sa/"
+  ],
+  "SDN": [
+    "https://suna-sd.net/"
+  ],
+  "SEN": [
+    "https://www.presidence.sn/fr/",
+    "https://primature.sn/"
+  ],
+  "SGP": [
+    "https://www.pmo.gov.sg/",
+    "https://www.istana.gov.sg/"
+  ],
+  "SLB": [
+    "https://solomons.gov.sb/"
+  ],
+  "SLE": [
+    "https://statehouse.gov.sl/"
+  ],
+  "SLV": [
+    "https://www.presidencia.gob.sv/"
+  ],
+  "SMR": [
+    "https://www.reggenzadellarepubblica.sm/",
+    "https://www.gov.sm/"
+  ],
+  "SOM": [
+    "https://villasomalia.gov.so/",
+    "https://opm.gov.so/"
+  ],
+  "SRB": [
+    "https://www.predsednik.rs/en",
+    "https://www.srbija.gov.rs/"
+  ],
+  "SSD": [
+    "https://www.goss.org/"
+  ],
+  "STP": [
+    "https://www.presidencia.st/",
+    "https://www.gov.st/"
+  ],
+  "SUR": [
+    "https://www.gov.sr/"
+  ],
+  "SVK": [
+    "https://www.prezident.sk/",
+    "https://www.vlada.gov.sk/"
+  ],
+  "SVN": [
+    "https://www.predsednica-slo.si/",
+    "https://www.gov.si/en/"
+  ],
+  "SWE": [
+    "https://www.government.se/",
+    "https://www.kungahuset.se/"
+  ],
+  "SWZ": [
+    "https://www.gov.sz/"
+  ],
+  "SYC": [
+    "https://www.statehouse.gov.sc/",
+    "https://www.egov.sc/"
+  ],
+  "SYR": [
+    "https://sana.sy/en/"
+  ],
+  "TCD": [
+    "https://www.presidence.td/"
+  ],
+  "TGO": [
+    "https://presidence.gouv.tg/",
+    "https://www.republiquetogolaise.com/"
+  ],
+  "THA": [
+    "https://www.thaigov.go.th/",
+    "https://www.prd.go.th/"
+  ],
+  "TJK": [
+    "http://www.president.tj/en"
+  ],
+  "TKM": [
+    "https://www.turkmenistan.gov.tm/en",
+    "https://tdh.gov.tm/en/"
+  ],
+  "TLS": [
+    "https://presidenciarepublica.tl/",
+    "https://timor-leste.gov.tl/"
+  ],
+  "TON": [
+    "https://www.pmo.gov.to/",
+    "https://www.gov.to/"
+  ],
+  "TTO": [
+    "https://www.opm.gov.tt/"
+  ],
+  "TUN": [
+    "https://www.pm.gov.tn/ar"
+  ],
+  "TUR": [
+    "https://www.iletisim.gov.tr/english"
+  ],
+  "TZA": [
+    "https://www.ikulu.go.tz/",
+    "https://www.tanzania.go.tz/"
+  ],
+  "UGA": [
+    "https://www.statehouse.go.ug/",
+    "https://www.gou.go.ug/"
+  ],
+  "UKR": [
+    "https://www.president.gov.ua/en",
+    "https://www.kmu.gov.ua/en"
+  ],
+  "URY": [
+    "https://www.gub.uy/presidencia/"
+  ],
+  "USA": [
+    "https://www.whitehouse.gov/administration/"
+  ],
+  "UZB": [
+    "https://president.uz/en",
+    "https://gov.uz/en"
+  ],
+  "VAT": [
+    "https://www.vatican.va/content/vatican/en.html"
+  ],
+  "VCT": [
+    "https://www.gov.vc/"
+  ],
+  "VEN": [
+    "http://www.presidencia.gob.ve/"
+  ],
+  "VNM": [
+    "https://en.baochinhphu.vn/",
+    "https://chinhphu.vn/"
+  ],
+  "VUT": [
+    "https://www.gov.vu/",
+    "https://pmo.gov.vu/en/"
+  ],
+  "WSM": [
+    "https://www.samoagovt.ws/",
+    "https://www.mpmc.gov.ws/"
+  ],
+  "YEM": [
+    "https://www.sabanew.net/",
+    "https://www.presidentalalimi.net/"
+  ],
+  "ZAF": [
+    "https://www.thepresidency.gov.za/",
+    "https://www.gov.za/"
+  ],
+  "ZMB": [
+    "https://www.zambia.gov.zm/"
+  ]
+}
