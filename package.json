@@ -18,7 +18,8 @@
     "db:export": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs export",
     "db:import": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs import",
     "db:status": "node --disable-warning=ExperimentalWarning scripts/local-db.mjs status",
-    "db:refresh": "tsx --tsconfig tsconfig.json scripts/refresh-local.ts"
+    "db:refresh": "tsx --tsconfig tsconfig.json scripts/refresh-local.ts",
+    "db:seed:supabase": "tsx --env-file-if-exists=.env.local --tsconfig tsconfig.json scripts/seed-supabase.ts"
   },
   "overrides": {
     "rolldown": "1.2.1",

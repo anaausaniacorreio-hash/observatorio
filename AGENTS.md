@@ -29,4 +29,5 @@ use the editor.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
 
-- Serve the atlas from the latest single public snapshot in Lovable Cloud, with the bundled JSON as a read-only fallback; weekly refreshes must be authenticated and replace the snapshot only after all 195 countries are present so a source outage never erases the last good data.
+- Serve the atlas from the latest single public snapshot in the project's own Supabase database (table `atlas_snapshots`, schema in `database/migrations/`), with the bundled JSON as a read-only fallback; weekly refreshes must be authenticated and replace the snapshot only after all 195 countries are present so a source outage never erases the last good data.
+- This repository (observatorio) no longer uses Lovable Cloud for data: schema changes go in a new numbered file in `database/migrations/`, never in `supabase/migrations/` or `drizzle/`.

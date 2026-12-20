@@ -65,6 +65,30 @@ npm run db:refresh -- --bundle   # também regrava src/data/atlas.json, a reserv
 
 Para refazer a lista de países: `node scripts/build-countries.mjs <territoryContainment.json do CLDR> <JSON de países da CIA>` (os endereços estão no início do script).
 
+## Banco de dados próprio (Supabase)
+
+Este repositório guarda o atlas num projeto Supabase seu, não no Lovable Cloud. A tabela é uma só,
+`atlas_snapshots`, com uma linha que contém o atlas inteiro em JSON.
+
+1. Crie um projeto em [supabase.com](https://supabase.com) (o plano gratuito basta).
+2. No **SQL Editor**, cole e rode `database/migrations/0001_create_atlas_snapshots.sql`.
+   Ela cria a tabela, libera só a leitura para o público e deixa a gravação para a chave secreta.
+   Pode rodar de novo sem erro.
+3. Em **Project Settings → API**, copie a URL e as chaves para um arquivo `.env.local`
+   (não vai para o git):
+
+   ```
+   SUPABASE_URL=https://<seu-projeto>.supabase.co
+   SUPABASE_PUBLISHABLE_KEY=sb_publishable_...
+   SUPABASE_SERVICE_ROLE_KEY=sb_secret_...
+   ```
+
+4. Carregue os dados: `npm run db:seed:supabase` envia os dados empacotados em
+   `src/data/atlas.json`; com `-- --refresh` baixa tudo das fontes antes (≈2,5 min);
+   com `-- --dry-run` só confere. O script recusa o envio se não houver os 195 países e,
+   no fim, confere a leitura pública do mesmo jeito que o site lê.
+5. Use as mesmas três variáveis na Vercel (próxima seção).
+
 ## Deploy na Vercel
 
 O projeto publica na Vercel sem mudar o código: no build de lá, o nitro detecta a Vercel e gera
@@ -76,13 +100,13 @@ O projeto publica na Vercel sem mudar o código: no build de lá, o nitro detect
 
    | Variável | Para quê | Obrigatória |
    |---|---|---|
-   | `SUPABASE_URL` | ler a versão mais recente salva no Lovable Cloud | não¹ |
+   | `SUPABASE_URL` | ler a versão mais recente salva no seu Supabase | não¹ |
    | `SUPABASE_PUBLISHABLE_KEY` | idem (chave pública) | não¹ |
    | `SUPABASE_SERVICE_ROLE_KEY` | salvar a atualização semanal no banco | só para a atualização |
    | `CRON_SECRET` | proteger a rota de atualização (a Vercel envia esse valor) | só para a atualização |
 
    ¹ Sem elas o site mostra os dados empacotados em `src/data/atlas.json`.
-   Os valores públicos estão no `.env`; a chave de serviço fica com o Lovable Cloud.
+   Os valores estão em Supabase → Project Settings → API (seção anterior).
 
 3. A atualização roda toda segunda-feira às 06:00 UTC (agendada em `vite.config.ts`), com até
    300 s de execução. Sem `CRON_SECRET` a rota responde 404 e nada é alterado; a versão salva só é
