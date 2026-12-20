@@ -9,10 +9,24 @@
 // You can pass additional config via defineConfig({ vite: { ... }, etc... }) if needed.
 import { defineConfig } from "@lovable.dev/vite-tanstack-config";
 
+// Opções do nitro para o deploy pela Vercel (o nitro detecta a Vercel sozinho no build de lá).
+// No Lovable o build continua indo para o Cloudflare e estas opções são ignoradas.
+// Os tipos do @lovable.dev/vite-tanstack-config só declaram as opções do Cloudflare, mas ele
+// repassa ao nitro tudo o que recebe; por isso o objeto é tipado de forma genérica.
+const vercelNitroOptions: Record<string, unknown> = {
+  vercel: {
+    // A atualização semanal leva cerca de 2 minutos e meio (CIA, ElectionGuide e sites oficiais).
+    functions: { maxDuration: 300 },
+    // Toda segunda-feira às 06:00 UTC; a Vercel chama a rota com "Authorization: Bearer <CRON_SECRET>".
+    config: { crons: [{ path: "/api/public/jobs/refresh-atlas", schedule: "0 6 * * 1" }] },
+  },
+};
+
 export default defineConfig({
   tanstackStart: {
     // Redirect TanStack Start's bundled server entry to src/server.ts (our SSR error wrapper).
     // nitro/vite builds from this
     server: { entry: "server" },
   },
+  nitro: { ...vercelNitroOptions },
 });

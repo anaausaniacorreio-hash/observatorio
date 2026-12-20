@@ -64,3 +64,26 @@ npm run db:refresh -- --bundle   # também regrava src/data/atlas.json, a reserv
 ```
 
 Para refazer a lista de países: `node scripts/build-countries.mjs <territoryContainment.json do CLDR> <JSON de países da CIA>` (os endereços estão no início do script).
+
+## Deploy na Vercel
+
+O projeto publica na Vercel sem mudar o código: no build de lá, o nitro detecta a Vercel e gera
+`.vercel/output` (no Lovable o build continua indo para o Cloudflare).
+
+1. Na Vercel, **Add New → Project** e importe o repositório. Deixe o *Framework Preset* em **Other**;
+   o comando de build é o `build` do `package.json`.
+2. Em **Settings → Environment Variables**, cadastre:
+
+   | Variável | Para quê | Obrigatória |
+   |---|---|---|
+   | `SUPABASE_URL` | ler a versão mais recente salva no Lovable Cloud | não¹ |
+   | `SUPABASE_PUBLISHABLE_KEY` | idem (chave pública) | não¹ |
+   | `SUPABASE_SERVICE_ROLE_KEY` | salvar a atualização semanal no banco | só para a atualização |
+   | `CRON_SECRET` | proteger a rota de atualização (a Vercel envia esse valor) | só para a atualização |
+
+   ¹ Sem elas o site mostra os dados empacotados em `src/data/atlas.json`.
+   Os valores públicos estão no `.env`; a chave de serviço fica com o Lovable Cloud.
+
+3. A atualização roda toda segunda-feira às 06:00 UTC (agendada em `vite.config.ts`), com até
+   300 s de execução. Sem `CRON_SECRET` a rota responde 404 e nada é alterado; a versão salva só é
+   substituída quando os 195 países chegam completos.

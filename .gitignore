@@ -33,3 +33,6 @@ dist-ssr
 
 # Banco SQLite local (npm run db:seed)
 local-db/
+
+# Saída de build da Vercel
+.vercel
